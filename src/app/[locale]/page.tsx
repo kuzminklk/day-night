@@ -1,5 +1,7 @@
+import {hasLocale} from 'next-intl';
 import {setRequestLocale} from 'next-intl/server';
-import type {Locale} from '@/i18n/routing';
+import {redirect} from 'next/navigation';
+import {routing, type Locale} from '@/i18n/routing';
 import HomeHero from '@/components/sections/home/HomeHero/HomeHero';
 import HomeMarquee from '@/components/sections/home/HomeMarquee/HomeMarquee';
 import HomeManifesto from '@/components/sections/home/HomeManifesto/HomeManifesto';
@@ -21,6 +23,9 @@ interface HomePageProps {
  */
 export default async function HomePage({params}: HomePageProps) {
 	const {locale} = await params;
+	// The locale layout generates only ru/be/en, so this is defence in depth for
+	// a future routing change; an unknown value must never reach the content.
+	if (!hasLocale(routing.locales, locale)) redirect(`/${routing.defaultLocale}`);
 	setRequestLocale(locale);
 
 	const activeLocale = locale as Locale;

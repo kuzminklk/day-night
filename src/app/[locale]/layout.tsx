@@ -26,6 +26,13 @@ export function generateStaticParams() {
 	return routing.locales.map((locale) => ({locale}));
 }
 
+/**
+ * Only ru/be/en exist. Dotted root paths (e.g. /favicon.ico, /contact.html)
+ * skip the locale middleware and would otherwise bind the first segment as a
+ * bogus locale, so unknown values must be unmatched routes (global 404).
+ */
+export const dynamicParams = false;
+
 export const viewport: Viewport = {
 	width: 'device-width',
 	initialScale: 1,

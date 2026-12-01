@@ -131,7 +131,10 @@ the root layout lives in the `[locale]` dynamic segment and Next.js cannot compo
 a route-level `not-found.tsx` there (ADR 0008). Do not add `notFound()` calls to
 pages: generate every dynamic route parameter at build time and set
 `dynamicParams = false` (as the collection route does), so unknown values become
-unmatched routes. Never re-add a `[...rest]` catch-all page.
+unmatched routes. Never re-add a `[...rest]` catch-all page. The locale layout sets
+`dynamicParams = false` so dotted root paths (`/favicon.ico`, `/contact.html`)
+that bypass the locale middleware become unmatched routes instead of binding a
+bogus locale.
 
 **i18n and SEO.** Every visible change needs all three locales. Dates and prices
 are formatted per locale (`src/lib/format.ts`); prices use the `BYN` currency
