@@ -57,9 +57,11 @@ builds share the workspace (the Lead uses `:3000`). The default dist directory i
 comments, commits, README, AGENTS and all documentation are English. Russian is
 the source: `messages/ru/` for UI strings and the Russian seeds in
 `src/content/` for domain data. Every Russian key must have `be` and `en`
-counterparts; never ship a partially translated locale. The brand name stays
-«День Ночь» in Russian and Belarusian and is set as "Day Night" in English
-marketing copy, while the Russian name may appear as the wordmark in all locales.
+counterparts; never ship a partially translated locale. The brand is localised in running copy:
+«День Ночь» in Russian, «Дзень Ноч» in Belarusian (the form used in the salon's
+own Belarusian posts) and "Day Night" in English. The outlined logotype stays the
+Russian «День Ночь» in the wordmark on every locale; legal and contact strings use
+the localised form.
 Belarusian is a first-class locale: posts and articles about the salon are
 occasionally published in Belarusian, so the tone must be natural, not a
 calque of Russian.
@@ -92,7 +94,9 @@ resized derivatives live under `public/images/`, with provenance and credits in
 `docs/content/image-credits.md`. Alt text and captions are content data with all
 three locales. Never caption a photo as showing something it does not show.
 
-**Design system.** Reference design tokens only from `src/styles/tokens.css`;
+**Design system.** Reference design tokens only from `src/styles/tokens.css`
+(including the media-ink family `--media-ink`, `--media-ink-muted`,
+`--media-scrim` for text over photography);
 never hardcode colours, font sizes, radii, spacings, shadows or motion durations.
 Use the global utility classes from `src/styles/base.css` and the theme tokens
 that flip through `[data-theme='light'|'dark']` on `<html>`. The theme switcher is
@@ -120,6 +124,14 @@ SVG, and `prefers-reduced-motion` support. Target WCAG 2.2 AA. Keep the skip lin
 tiny client components. Every image needs `width`/`height` (or `fill` inside an
 aspect-ratio frame) and a correct `sizes` value. Keep the initial page light: no
 third-party tags, no analytics, no external font requests at runtime.
+
+**404 and unknown routes.** There is exactly one 404 document:
+`src/app/global-not-found.tsx` (enabled by `experimental.globalNotFound`), because
+the root layout lives in the `[locale]` dynamic segment and Next.js cannot compose
+a route-level `not-found.tsx` there (ADR 0008). Do not add `notFound()` calls to
+pages: generate every dynamic route parameter at build time and set
+`dynamicParams = false` (as the collection route does), so unknown values become
+unmatched routes. Never re-add a `[...rest]` catch-all page.
 
 **i18n and SEO.** Every visible change needs all three locales. Dates and prices
 are formatted per locale (`src/lib/format.ts`); prices use the `BYN` currency
