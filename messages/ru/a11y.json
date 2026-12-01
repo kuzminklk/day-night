@@ -1,0 +1,13 @@
+{
+	"a11y": {
+		"skip": "Перейти к содержанию",
+		"languageSwitcher": "Выбор языка",
+		"themeToggle": "Переключить тему: день или ночь",
+		"galleryFilter": "Фильтр работ",
+		"lightboxClose": "Закрыть просмотр",
+		"lightboxPrev": "Предыдущее фото",
+		"lightboxNext": "Следующее фото",
+		"lightboxOpen": "Открыть фото",
+		"externalLink": "Откроется в новой вкладке"
+	}
+}

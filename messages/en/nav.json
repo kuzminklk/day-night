@@ -1,0 +1,12 @@
+{
+	"nav": {
+		"home": "Home",
+		"collections": "Collections",
+		"gallery": "Gallery",
+		"about": "About",
+		"contacts": "Contacts",
+		"ariaLabel": "Main navigation",
+		"openMenu": "Open menu",
+		"closeMenu": "Close menu"
+	}
+}

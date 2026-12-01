@@ -1,0 +1,8 @@
+{
+	"theme": {
+		"label": "Theme",
+		"light": "Day",
+		"dark": "Night",
+		"hint": "Day is light, night is dark"
+	}
+}
