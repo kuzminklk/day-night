@@ -3,6 +3,7 @@ import {Link} from '@/i18n/navigation';
 import type {Locale} from '@/i18n/routing';
 import {pick} from '@/content';
 import type {Collection} from '@/content';
+import Reveal from '@/components/ui/Reveal';
 import TypographicPanel from './TypographicPanel';
 import styles from './CollectionRow.module.css';
 
@@ -26,7 +27,7 @@ export default function CollectionRow({
 
 	return (
 		<article className={`${styles.row} ${reversed ? styles.reversed : ''}`}>
-			<div className={styles.visual}>
+			<Reveal className={styles.visual}>
 				{picture ? (
 					<div className="image-frame">
 						<Image
@@ -39,8 +40,8 @@ export default function CollectionRow({
 				) : (
 					<TypographicPanel collection={collection} locale={locale} />
 				)}
-			</div>
-			<div className={styles.body}>
+			</Reveal>
+			<Reveal className={styles.body} delay={80}>
 				<p className="label">{label}</p>
 				<h2 className={styles.title}>{pick(locale, collection.title)}</h2>
 				<p className={styles.tagline}>{pick(locale, collection.tagline)}</p>
@@ -51,7 +52,7 @@ export default function CollectionRow({
 						→
 					</span>
 				</Link>
-			</div>
+			</Reveal>
 		</article>
 	);
 }
