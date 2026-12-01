@@ -1,0 +1,13 @@
+{
+	"a11y": {
+		"skip": "Skip to content",
+		"languageSwitcher": "Choose language",
+		"themeToggle": "Toggle theme: day or night",
+		"galleryFilter": "Filter works",
+		"lightboxClose": "Close viewer",
+		"lightboxPrev": "Previous photo",
+		"lightboxNext": "Next photo",
+		"lightboxOpen": "Open photo",
+		"externalLink": "Opens in a new tab"
+	}
+}

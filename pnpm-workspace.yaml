@@ -1,0 +1,13 @@
+packages:
+  - .
+
+# The prebuilt binaries shipped with sharp/@swc/core/@parcel/watcher are enough;
+# do not rebuild them and do not auto-run installs before scripts.
+verifyDepsBeforeRun: false
+ignoredBuiltDependencies:
+  - sharp
+  - '@parcel/watcher'
+  - '@swc/core'
+
+nodeLinker: hoisted
+autoInstallPeers: false

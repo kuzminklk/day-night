@@ -1,0 +1,13 @@
+{
+	"a11y": {
+		"skip": "Перайсці да змесціва",
+		"languageSwitcher": "Выбар мовы",
+		"themeToggle": "Пераключыць тэму: дзень або ноч",
+		"galleryFilter": "Фільтр прац",
+		"lightboxClose": "Закрыць прагляд",
+		"lightboxPrev": "Папярэдняе фота",
+		"lightboxNext": "Наступнае фота",
+		"lightboxOpen": "Адкрыць фота",
+		"externalLink": "Адкрыецца ў новай укладцы"
+	}
+}
