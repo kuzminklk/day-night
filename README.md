@@ -26,6 +26,12 @@ Testing: Vitest, a custom i18n parity check
 Deployment: Vercel, static prerender per locale
 Version Control: Git, GitHub
 
+### Live
+
+- Russian — https://day-night-nu.vercel.app/ru
+- Belarusian — https://day-night-nu.vercel.app/be
+- English — https://day-night-nu.vercel.app/en
+
 ### Documentation
 
 - [AGENTS.md](AGENTS.md) — project guide for artificial-intelligence agents
