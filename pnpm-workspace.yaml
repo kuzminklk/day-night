@@ -1,13 +1,13 @@
 packages:
   - .
 
-# The prebuilt binaries shipped with sharp/@swc/core/@parcel/watcher are enough;
-# do not rebuild them and do not auto-run installs before scripts.
+# Prebuilt binaries ship with these packages as optional dependencies; their
+# install scripts are deliberately not run (and not required) on CI/Vercel.
 verifyDepsBeforeRun: false
-ignoredBuiltDependencies:
-  - sharp
-  - '@parcel/watcher'
-  - '@swc/core'
+allowBuilds:
+  sharp: false
+  '@swc/core': false
+  '@parcel/watcher': false
 
 nodeLinker: hoisted
 autoInstallPeers: false
