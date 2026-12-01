@@ -1,0 +1,65 @@
+# Vercel deployment
+
+## Project
+
+| Field | Value |
+| --- | --- |
+| Vercel project | `day-night` |
+| Project ID | `prj_yyseeYEcQilPfUDOFfVGzf9bOlvf` |
+| Team | `kuzminklk` (personal scope), team id `team_eKHdlzyIpIXyna81thEhuUi0` |
+| Framework | Next.js (auto-detected) |
+| Production branch | `main` |
+| Repository | https://github.com/kuzminklk/day-night |
+| Domain | https://day-night-nu.vercel.app |
+
+The project was created through the Composio **Vercel** MCP toolkit
+(`VERCEL_CREATE_PROJECT2`) and linked to the GitHub repository, so a push to
+`main` can produce a production deployment. Deployments can also be triggered
+explicitly with `VERCEL_CREATE_NEW_DEPLOYMENT` using the GitHub source
+(`repoId` 1479929676, `ref` `main`).
+
+## Required configuration
+
+- Build command: `pnpm build` (default).
+- Install command: `pnpm install` (default).
+- Output: `.next` (default).
+- Environment: `NEXT_PUBLIC_SITE_URL` must hold the production URL so canonical
+  links, Open Graph and JSON-LD point at the deployment domain instead of the
+  fallback in `src/lib/site.ts`.
+- Node version: Vercel default (project created with Node 26.x). The project
+  requires Node ≥ 20.9 per Next.js 16.
+- `pnpm-workspace.yaml` sets `verifyDepsBeforeRun: false` and marks
+  `sharp`, `@swc/core` and `@parcel/watcher` as ignored builds: their prebuilt
+  binaries are sufficient and rebuilds are unnecessary.
+
+## Deploy manually
+
+1. Ensure `main` is pushed to GitHub.
+2. Create a deployment from the GitHub source for the repository id `1479929676`
+   and ref `main` (MCP `VERCEL_CREATE_NEW_DEPLOYMENT`), or push a commit to
+   `main` if git deployments are enabled.
+3. Poll `VERCEL_GET_DEPLOYMENT` / `VERCEL_GET_DEPLOYMENT_EVENTS2` until the
+   deployment is `READY` or `ERROR`.
+4. Read the assigned production domain with `VERCEL_GET_PROJECT_DOMAINS`, add it
+   as `NEXT_PUBLIC_SITE_URL` (`VERCEL_ADD_ENVIRONMENT_VARIABLE`), then redeploy so
+   the absolute URLs match the domain.
+
+## Rollback
+
+1. List the project's deployments and pick the last `READY` production
+   deployment (`VERCEL_GET_PROJECTS`/`VERCEL_GET_DEPLOYMENT`).
+2. Promote it again with `VERCEL_CREATE_NEW_DEPLOYMENT` using the existing
+   `deploymentId`, or redeploy the previous commit SHA with `gitSource.sha`.
+3. Or revert the offending commit on `main` and push; Vercel rebuilds `main`.
+
+## Troubleshooting
+
+- **Build fails on `pnpm install` with `ERR_PNPM_IGNORED_BUILDS`** — the
+  `ignoredBuiltDependencies` list in `pnpm-workspace.yaml` must name the packages
+  whose build scripts are intentionally skipped.
+- **Fonts fail during build** — `next/font/google` needs network access at build
+  time; Vercel provides it. Do not switch to runtime Google Fonts.
+- **Wrong canonical domain** — `NEXT_PUBLIC_SITE_URL` is missing in the project
+  environment, or the site was deployed before the domain was assigned.
+- **404 on `/`** — the next-intl middleware must be deployed; check that
+  `src/proxy.ts` is present and `#[locale]` routes were prerendered.
