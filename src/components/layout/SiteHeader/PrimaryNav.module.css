@@ -1,0 +1,62 @@
+/*
+ * Desktop primary navigation: tiny uppercase tracked labels with an accent
+ * hairline that draws in on hover; the current page keeps it visible.
+ */
+
+.primaryNav {
+	display: flex;
+	align-items: center;
+}
+
+.list {
+	display: flex;
+	align-items: center;
+	gap: clamp(1rem, 2vw, 2rem);
+}
+
+.item {
+	display: flex;
+}
+
+.link {
+	position: relative;
+	display: inline-block;
+	padding-block: var(--space-2);
+	font-family: var(--font-body);
+	font-size: var(--fs-label);
+	font-weight: var(--fw-medium);
+	line-height: var(--lh-label);
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	white-space: nowrap;
+	color: var(--ink-muted);
+	transition: color var(--dur-fast) var(--ease-out);
+}
+
+.link::after {
+	content: '';
+	position: absolute;
+	inset-inline: 0;
+	inset-block-end: 0.1rem;
+	block-size: 1px;
+	background: var(--accent);
+	transform: scaleX(0);
+	transform-origin: left center;
+	transition: transform var(--dur-base) var(--ease-out);
+}
+
+.link:hover {
+	color: var(--ink);
+}
+
+.link:hover::after {
+	transform: scaleX(1);
+}
+
+.active {
+	color: var(--ink);
+}
+
+.active::after {
+	transform: scaleX(1);
+}

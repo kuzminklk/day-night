@@ -1,0 +1,171 @@
+/*
+ * Sticky header. A translucent paper/night surface with a hairline rule keeps
+ * the wordmark legible over any page while the content scrolls under it.
+ *
+ * Breakpoints:
+ *   < 64rem  compact: wordmark | theme switch | menu trigger
+ *   >= 64rem full:     wordmark | navigation | locale | theme | phone
+ */
+
+.header {
+	position: sticky;
+	inset-block-start: 0;
+	z-index: var(--z-header);
+	background: var(--header-bg);
+	border-block-end: var(--rule);
+	-webkit-backdrop-filter: blur(var(--header-blur)) saturate(1.4);
+	backdrop-filter: blur(var(--header-blur)) saturate(1.4);
+}
+
+/* Opaque fallback for browsers without backdrop-filter. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+	.header {
+		background: var(--bg);
+	}
+}
+
+.inner {
+	display: grid;
+	grid-template-columns: auto 1fr auto;
+	align-items: center;
+	gap: var(--space-4);
+	block-size: var(--header-h);
+}
+
+.brand {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: var(--tap-target);
+	justify-self: start;
+	color: var(--ink);
+	border-radius: var(--radius-sm);
+	--logo-mark: 1.75rem;
+	--logo-word-size: 0.9375rem;
+	--logo-gap: 0.55rem;
+}
+
+.brand:hover :global(.logo__word--accent) {
+	color: var(--accent-strong);
+}
+
+.nav {
+	display: none;
+	justify-self: center;
+}
+
+.actions {
+	display: flex;
+	align-items: center;
+	justify-self: end;
+	gap: var(--space-2);
+}
+
+.locale {
+	display: none;
+}
+
+.phone {
+	position: relative;
+	display: none;
+	align-items: center;
+	min-block-size: var(--tap-target);
+	gap: var(--space-2);
+	font-size: var(--fs-small);
+	font-weight: var(--fw-medium);
+	letter-spacing: 0.02em;
+	color: var(--ink);
+	transition: color var(--dur-fast) var(--ease-out);
+}
+
+.phone:hover {
+	color: var(--accent-strong);
+}
+
+.phoneNumber {
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+@media (max-width: 23.999rem) {
+	.brand {
+		--logo-mark: 1.5rem;
+		--logo-word-size: 0.875rem;
+	}
+}
+
+@media (min-width: 48rem) {
+	.inner {
+		gap: var(--space-5);
+	}
+
+	.actions {
+		gap: var(--space-3);
+	}
+
+	.brand {
+		--logo-mark: 2rem;
+		--logo-word-size: 1.0625rem;
+		--logo-gap: 0.65rem;
+	}
+}
+
+@media (min-width: 64rem) {
+	.inner {
+		gap: var(--space-6);
+	}
+
+	.nav {
+		display: block;
+	}
+
+	.locale {
+		display: block;
+	}
+
+	.actions {
+		gap: var(--space-4);
+	}
+
+	.phone {
+		display: inline-flex;
+		justify-content: center;
+		inline-size: 2.75rem;
+		block-size: 2.75rem;
+		border: var(--border-width) solid var(--border-strong);
+		border-radius: var(--radius-pill);
+	}
+
+	.phone:hover {
+		border-color: var(--ink);
+		background: var(--accent-soft);
+		color: var(--ink);
+	}
+
+	.phoneNumber {
+		position: absolute;
+		inline-size: 1px;
+		block-size: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+}
+
+@media (min-width: 80rem) {
+	.phone {
+		inline-size: auto;
+		block-size: auto;
+		padding: 0;
+		border: 0;
+		border-radius: 0;
+	}
+
+	.phoneNumber {
+		position: static;
+		inline-size: auto;
+		block-size: auto;
+		overflow: visible;
+		clip-path: none;
+		white-space: nowrap;
+	}
+}

@@ -1,0 +1,55 @@
+/*
+ * Locale switcher: three micro-labels, the active one underlined with the
+ * accent rule. Sizes stay small so the header keeps breathing.
+ */
+
+.localeSwitcher {
+	display: flex;
+	align-items: center;
+}
+
+.list {
+	display: flex;
+	align-items: center;
+	gap: 0.1rem;
+}
+
+.item {
+	display: flex;
+}
+
+.link {
+	display: inline-grid;
+	place-items: center;
+	min-inline-size: var(--tap-target);
+	min-block-size: var(--tap-target);
+	padding-inline: 0.2rem;
+	border-radius: var(--radius-sm);
+	font-family: var(--font-body);
+	font-size: var(--fs-label);
+	font-weight: var(--fw-semibold);
+	line-height: 1;
+	letter-spacing: 0.1em;
+	color: var(--ink-faint);
+	transition: color var(--dur-fast) var(--ease-out);
+}
+
+.link:hover {
+	color: var(--ink);
+}
+
+.active {
+	color: var(--ink);
+	text-decoration: underline;
+	text-decoration-color: var(--accent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.35em;
+}
+
+/* Desktop pointer/mouse context: keep the cluster compact (still > WCAG 24 px). */
+@media (min-width: 64rem) {
+	.link {
+		min-inline-size: 2rem;
+		min-block-size: 2.25rem;
+	}
+}

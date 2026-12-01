@@ -1,0 +1,186 @@
+/*
+ * Footer: the wordmark becomes the hero of the closing section, followed by a
+ * hairline grid of navigation and contacts and the small legal / credit print.
+ */
+
+.footer {
+	padding-block: var(--section-y) var(--space-7);
+	border-block-start: var(--rule);
+	background: var(--bg);
+}
+
+.brand {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: var(--tap-target);
+	margin-block-end: var(--space-8);
+	color: var(--ink);
+	border-radius: var(--radius-sm);
+	--logo-mark: clamp(2.25rem, 5.5vw, 4rem);
+	--logo-word-size: clamp(2.25rem, 7.5vw, 6rem);
+	--logo-gap: clamp(var(--space-3), 2vw, var(--space-5));
+}
+
+.brand :global(.logo__word--accent) {
+	color: var(--ink);
+}
+
+.brand:hover :global(.logo__word--accent) {
+	color: var(--accent-strong);
+}
+
+.top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--space-6);
+	padding-block-end: var(--space-8);
+	border-block-end: var(--rule);
+}
+
+.about {
+	max-inline-size: 36rem;
+	font-size: var(--fs-lead);
+	line-height: 1.5;
+	color: var(--ink-muted);
+	text-wrap: pretty;
+}
+
+.cta {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-3);
+}
+
+.ctaNote {
+	color: var(--ink-muted);
+}
+
+.ctaButton {
+	margin-block-start: var(--space-1);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: var(--space-7);
+	padding-block: var(--space-8);
+}
+
+.column {
+	min-inline-size: 0;
+}
+
+.columnTitle {
+	margin-block-end: var(--space-4);
+	color: var(--ink-faint);
+}
+
+.navList {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+}
+
+.navList .navLink {
+	display: inline-flex;
+	align-items: center;
+	align-self: flex-start;
+	min-block-size: var(--tap-target);
+	min-inline-size: var(--tap-target);
+	font-size: var(--fs-small);
+	color: var(--ink-muted);
+	transition: color var(--dur-fast) var(--ease-out);
+}
+
+.navLink:hover {
+	color: var(--ink);
+}
+
+.contactList {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.contactRow {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+}
+
+.contactValue {
+	margin: 0;
+	font-size: var(--fs-small);
+	color: var(--ink);
+}
+
+.phone {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: var(--tap-target);
+	font-family: var(--font-display);
+	font-size: var(--fs-h3);
+	line-height: 1.15;
+	color: var(--ink);
+	font-variant-numeric: tabular-nums;
+	transition: color var(--dur-fast) var(--ease-out);
+}
+
+.phone:hover {
+	color: var(--accent-strong);
+}
+
+.instagram {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-2);
+	align-self: flex-start;
+	min-block-size: var(--tap-target);
+	color: var(--ink);
+	transition: color var(--dur-fast) var(--ease-out);
+}
+
+.instagram:hover {
+	color: var(--accent-strong);
+}
+
+.bottom {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-2) var(--space-6);
+	padding-block-start: var(--space-6);
+	border-block-start: var(--rule);
+	font-size: var(--fs-label);
+	font-weight: var(--fw-medium);
+	letter-spacing: 0.08em;
+	line-height: var(--lh-label);
+	text-transform: uppercase;
+	color: var(--ink-faint);
+}
+
+.credit {
+	text-transform: none;
+	letter-spacing: 0.02em;
+}
+
+@media (min-width: 48rem) {
+	.grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 64rem) {
+	.grid {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		gap: var(--space-8);
+	}
+
+	.brand {
+		margin-block-end: var(--space-9);
+	}
+}

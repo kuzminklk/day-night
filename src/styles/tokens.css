@@ -1,0 +1,179 @@
+/*
+ * Design tokens — «День Ночь» (Day Night).
+ *
+ * This file is the single source of truth for the visual language. Components
+ * must reference these custom properties instead of hard-coding colours, sizes,
+ * spacing, radii, motion or z-index values (see AGENTS.md, "Design system").
+ *
+ * The token names published in docs/design/visual-language.md are a binding
+ * contract with the page developers: rename only with a coordinated migration.
+ *
+ * Theme switching: the no-flash inline script in ThemeScript.tsx sets
+ * `data-theme="light"` or `data-theme="dark"` on <html> before first paint.
+ * Without JavaScript the site renders in the light "day" theme.
+ */
+
+:root,
+[data-theme='light'] {
+	color-scheme: light;
+
+	/* ── Colour roles: day ──────────────────────────────────────────────── */
+	/* Paper white, near-black ink, sun-yellow accent. */
+	--bg: #faf9f5;
+	--surface: #ffffff;
+	--surface-alt: #f1efe7;
+	--surface-inverse: #0b0b0a;
+	--ink: #0b0b0a;
+	--ink-muted: #5d5a52;
+	--ink-faint: #6f6a5f; /* 5.1:1 on --bg, 4.7:1 on --surface-alt */
+	--ink-inverse: #faf9f5;
+	--border: rgb(11 11 10 / 12%);
+	--border-strong: rgb(11 11 10 / 26%);
+	--accent: #f2c200;
+	--accent-strong: #8a6d00; /* accent used as text/underline on --bg (AA) */
+	--accent-soft: #fbf3d3;
+	--accent-contrast: #0b0b0a; /* never white on yellow */
+	--accent-rgb: 242 194 0;
+	--focus-ring: #0b0b0a;
+	--overlay: rgb(11 11 10 / 55%);
+	--image-tint: rgb(11 11 10 / 18%);
+	--header-bg: rgb(250 249 245 / 88%);
+	--selection-bg: #f2c200;
+	--selection-ink: #0b0b0a;
+	--shadow-soft: 0 18px 48px -32px rgb(11 11 10 / 40%);
+	--shadow-lift: 0 40px 90px -52px rgb(11 11 10 / 48%);
+}
+
+[data-theme='dark'] {
+	color-scheme: dark;
+
+	/* ── Colour roles: night ────────────────────────────────────────────── */
+	/* Near-black surfaces with a blue-violet cast, off-white ink, violet accent. */
+	--bg: #07070c;
+	--surface: #0d0c14;
+	--surface-alt: #12111d;
+	--surface-inverse: #faf9f5;
+	--ink: #f4f2ff;
+	--ink-muted: #a8a2c6;
+	--ink-faint: #8a84a2; /* 5.7:1 on --bg, 5.3:1 on --surface-alt */
+	--ink-inverse: #0b0b0a;
+	--border: rgb(244 242 255 / 14%);
+	--border-strong: rgb(244 242 255 / 30%);
+	--accent: #7b6bff;
+	--accent-strong: #b3a6ff; /* accent used as text/underline on --bg (AA) */
+	--accent-soft: #1a1533;
+	--accent-contrast: #0b0b0a;
+	--accent-rgb: 123 107 255;
+	--focus-ring: #f4f2ff;
+	--overlay: rgb(7 7 12 / 72%);
+	--image-tint: rgb(7 7 12 / 40%);
+	--header-bg: rgb(7 7 12 / 88%);
+	--selection-bg: #7b6bff;
+	--selection-ink: #f4f2ff;
+	--shadow-soft: 0 18px 48px -32px rgb(0 0 0 / 80%);
+	--shadow-lift: 0 40px 90px -52px rgb(0 0 0 / 90%);
+}
+
+:root {
+	/* ── Typography ─────────────────────────────────────────────────────── */
+	/* Families are injected by next/font/google in src/app/[locale]/layout.tsx. */
+	--font-display: var(--font-playfair), 'Playfair Display', Georgia, 'Times New Roman', serif;
+	--font-body: var(--font-manrope), Manrope, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+	--fw-light: 300;
+	--fw-regular: 400;
+	--fw-medium: 500;
+	--fw-semibold: 600;
+	--fw-bold: 700;
+
+	/* Fluid type scale: min at 360 px, max at ~1440–1600 px. */
+	--fs-display-xl: clamp(4rem, 13vw, 14rem);
+	--fs-display: clamp(2.75rem, 8vw, 8.5rem);
+	--fs-statement: clamp(2rem, 4.6vw, 4.5rem);
+	--fs-h2: clamp(1.75rem, 3.4vw, 3.25rem);
+	--fs-h3: clamp(1.375rem, 2.2vw, 2rem);
+	--fs-h4: clamp(1.125rem, 1.5vw, 1.375rem);
+	--fs-lead: clamp(1.125rem, 1.5vw, 1.375rem);
+	--fs-body: clamp(1rem, 1.15vw, 1.1875rem);
+	--fs-small: 0.875rem;
+	--fs-label: clamp(0.6875rem, 0.72vw, 0.75rem);
+	--fs-index: clamp(2.5rem, 6.5vw, 6rem);
+
+	--lh-display: 0.95;
+	--lh-heading: 1.08;
+	--lh-body: 1.6;
+	--lh-label: 1.2;
+
+	--tracking-display: -0.025em;
+	--tracking-heading: -0.01em;
+	--tracking-body: 0;
+	--tracking-label: 0.18em;
+	--tracking-wide: 0.32em; /* micro-labels over photography */
+
+	--measure: 62ch;
+
+	/* Minimum touch target for interactive controls (WCAG 2.2 best practice). */
+	--tap-target: 2.75rem;
+
+	/* ── Spacing scale (4 px base) ──────────────────────────────────────── */
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-5: 1.5rem;
+	--space-6: 2rem;
+	--space-7: 3rem;
+	--space-8: 4rem;
+	--space-9: 6rem;
+	--space-10: 8rem;
+	--space-11: 10rem;
+
+	/* ── Layout ─────────────────────────────────────────────────────────── */
+	--container: 90rem;
+	--container-narrow: 56rem;
+	--gutter: clamp(1.25rem, 4vw, 4.5rem);
+	--section-y: clamp(4.5rem, 9vw, 9rem);
+	--grid-gap: clamp(0.75rem, 1.6vw, 1.5rem);
+	--header-h: 4.25rem;
+
+	/* ── Shape ──────────────────────────────────────────────────────────── */
+	--radius-sm: 2px;
+	--radius-md: 8px;
+	--radius-lg: 18px;
+	--radius-pill: 999px;
+	--border-width: 1px;
+	--rule: var(--border-width) solid var(--border);
+	--rule-strong: var(--border-width) solid var(--border-strong);
+
+	/* ── Motion ─────────────────────────────────────────────────────────── */
+	--ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+	--ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+	--ease-blinds: cubic-bezier(0.76, 0, 0.24, 1);
+	--dur-fast: 140ms;
+	--dur-base: 240ms;
+	--dur-slow: 480ms;
+	--dur-wipe: 720ms;
+	--dur-reveal: 900ms;
+
+	/* ── Focus ──────────────────────────────────────────────────────────── */
+	--focus-width: 2px;
+	--focus-offset: 3px;
+
+	/* ── Imagery ────────────────────────────────────────────────────────── */
+	--image-filter-mono: grayscale(1) contrast(1.06) brightness(0.97);
+	--image-scrim: linear-gradient(to top, rgb(0 0 0 / 55%) 0%, rgb(0 0 0 / 0%) 62%);
+	--header-blur: 14px;
+
+	/* ── Z-index ────────────────────────────────────────────────────────── */
+	--z-header: 100;
+	--z-overlay: 200;
+	--z-theme-wipe: 250;
+	--z-modal: 400;
+	--z-skip-link: 500;
+}
+
+@media (min-width: 48rem) {
+	:root {
+		--header-h: 5rem;
+	}
+}
