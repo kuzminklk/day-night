@@ -43,54 +43,60 @@ hard-code hex values. The theme flips through `[data-theme='light'|'dark']` on
 
 ### 3.1 Day theme (default, light)
 
-| Token                                | Value                    | Role                                                                      |
-| ------------------------------------ | ------------------------ | ------------------------------------------------------------------------- |
-| `--bg`                               | `#faf9f5`                | page / paper white                                                        |
-| `--surface`                          | `#ffffff`                | raised cards, panels, matted frames                                       |
-| `--surface-alt`                      | `#f1efe7`                | alternate bands, image placeholders                                       |
-| `--surface-inverse`                  | `#0b0b0a`                | inverted panel (dark block in light theme)                                |
-| `--ink`                              | `#0b0b0a`                | primary text / near-black ink                                             |
-| `--ink-muted`                        | `#5d5a52`                | body copy, secondary text (7.5:1 on `--bg`)                               |
-| `--ink-faint`                        | `#6f6a5f`                | labels, meta, section indices (5.1:1 on `--bg`, 4.7:1 on `--surface-alt`) |
-| `--ink-inverse`                      | `#faf9f5`                | text on `--surface-inverse`                                               |
-| `--border`                           | `rgb(11 11 10 / 12%)`    | hairline rules                                                            |
-| `--border-strong`                    | `rgb(11 11 10 / 26%)`    | framed controls, emphasised rules                                         |
-| `--accent`                           | `#f2c200`                | sun yellow: focus dashes, active rule, CTA hover                          |
-| `--accent-strong`                    | `#8a6d00`                | accent as text/underline on light (5.7:1)                                 |
-| `--accent-soft`                      | `#fbf3d3`                | tinted wash behind hover states                                           |
-| `--accent-contrast`                  | `#0b0b0a`                | text/icon on `--accent` — **never white on yellow**                       |
-| `--accent-rgb`                       | `242 194 0`              | for `rgb(var(--accent-rgb) / …)`                                          |
-| `--focus-ring`                       | `#0b0b0a`                | focus outline                                                             |
-| `--overlay`                          | `rgb(11 11 10 / 55%)`    | scrims, overlays                                                          |
-| `--image-tint`                       | `rgb(11 11 10 / 18%)`    | optional tint over atmosphere photos                                      |
-| `--header-bg`                        | `rgb(250 249 245 / 88%)` | sticky header surface (blurred)                                           |
-| `--selection-bg` / `--selection-ink` | `#f2c200` / `#0b0b0a`    | text selection                                                            |
-| `--shadow-soft` / `--shadow-lift`    | two soft long shadows    | floating panels only                                                      |
+| Token                                | Value                                                               | Role                                                                      |
+| ------------------------------------ | ------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| `--bg`                               | `#faf9f5`                                                           | page / paper white                                                        |
+| `--surface`                          | `#ffffff`                                                           | raised cards, panels, matted frames                                       |
+| `--surface-alt`                      | `#f1efe7`                                                           | alternate bands, image placeholders                                       |
+| `--surface-inverse`                  | `#0b0b0a`                                                           | inverted panel (dark block in light theme)                                |
+| `--ink`                              | `#0b0b0a`                                                           | primary text / near-black ink                                             |
+| `--ink-muted`                        | `#5d5a52`                                                           | body copy, secondary text (7.5:1 on `--bg`)                               |
+| `--ink-faint`                        | `#6f6a5f`                                                           | labels, meta, section indices (5.1:1 on `--bg`, 4.7:1 on `--surface-alt`) |
+| `--ink-inverse`                      | `#faf9f5`                                                           | text on `--surface-inverse`                                               |
+| `--border`                           | `rgb(11 11 10 / 12%)`                                               | hairline rules                                                            |
+| `--border-strong`                    | `rgb(11 11 10 / 26%)`                                               | framed controls, emphasised rules                                         |
+| `--accent`                           | `#f2c200`                                                           | sun yellow: focus dashes, active rule, CTA hover                          |
+| `--accent-strong`                    | `#8a6d00`                                                           | accent as text/underline on light (5.7:1)                                 |
+| `--accent-soft`                      | `#fbf3d3`                                                           | tinted wash behind hover states                                           |
+| `--accent-contrast`                  | `#0b0b0a`                                                           | text/icon on `--accent` — **never white on yellow**                       |
+| `--accent-rgb`                       | `242 194 0`                                                         | for `rgb(var(--accent-rgb) / …)`                                          |
+| `--focus-ring`                       | `#0b0b0a`                                                           | focus outline                                                             |
+| `--overlay`                          | `rgb(11 11 10 / 55%)`                                               | scrims, overlays                                                          |
+| `--image-tint`                       | `rgb(11 11 10 / 18%)`                                               | optional tint over atmosphere photos                                      |
+| `--media-ink`                        | `#ffffff`                                                           | text/icons over full-bleed photography                                    |
+| `--media-ink-muted`                  | `rgb(255 255 255 / 78%)`                                            | secondary text over full-bleed photography                                |
+| `--media-scrim`                      | `linear-gradient(to top, rgb(0 0 0 / 58%) 0%, rgb(0 0 0 / 0%) 72%)` | bottom-up scrim for captions over photos                                  |
+| `--header-bg`                        | `rgb(250 249 245 / 88%)`                                            | sticky header surface (blurred)                                           |
+| `--selection-bg` / `--selection-ink` | `#f2c200` / `#0b0b0a`                                               | text selection                                                            |
+| `--shadow-soft` / `--shadow-lift`    | two soft long shadows                                               | floating panels only                                                      |
 
 ### 3.2 Night theme (dark)
 
-| Token                                | Value                    | Role                                                     |
-| ------------------------------------ | ------------------------ | -------------------------------------------------------- |
-| `--bg`                               | `#07070c`                | near-black page with a blue-violet cast                  |
-| `--surface`                          | `#0d0c14`                | elevated surfaces                                        |
-| `--surface-alt`                      | `#12111d`                | alternate bands                                          |
-| `--surface-inverse`                  | `#faf9f5`                | inverted panel                                           |
-| `--ink`                              | `#f4f2ff`                | off-white ink                                            |
-| `--ink-muted`                        | `#a8a2c6`                | body copy (8.9:1 on `--bg`)                              |
-| `--ink-faint`                        | `#8a84a2`                | labels, meta (5.7:1 on `--bg`, 5.3:1 on `--surface-alt`) |
-| `--ink-inverse`                      | `#0b0b0a`                | text on `--surface-inverse`                              |
-| `--border`                           | `rgb(244 242 255 / 14%)` | hairlines                                                |
-| `--border-strong`                    | `rgb(244 242 255 / 30%)` | framed controls                                          |
-| `--accent`                           | `#7b6bff`                | blue-violet accent; dark text on it (5.0:1)              |
-| `--accent-strong`                    | `#b3a6ff`                | accent as text/underline on dark (9.2:1)                 |
-| `--accent-soft`                      | `#1a1533`                | deep blue-violet surface tint                            |
-| `--accent-contrast`                  | `#0b0b0a`                | text/icon on `--accent`                                  |
-| `--accent-rgb`                       | `123 107 255`            | for alpha mixing                                         |
-| `--focus-ring`                       | `#f4f2ff`                | focus outline                                            |
-| `--overlay`                          | `rgb(7 7 12 / 72%)`      | scrims                                                   |
-| `--image-tint`                       | `rgb(7 7 12 / 40%)`      | tint over atmosphere photos                              |
-| `--header-bg`                        | `rgb(7 7 12 / 88%)`      | sticky header surface                                    |
-| `--selection-bg` / `--selection-ink` | `#7b6bff` / `#f4f2ff`    | text selection                                           |
+| Token                                | Value                                                               | Role                                                     |
+| ------------------------------------ | ------------------------------------------------------------------- | -------------------------------------------------------- |
+| `--bg`                               | `#07070c`                                                           | near-black page with a blue-violet cast                  |
+| `--surface`                          | `#0d0c14`                                                           | elevated surfaces                                        |
+| `--surface-alt`                      | `#12111d`                                                           | alternate bands                                          |
+| `--surface-inverse`                  | `#faf9f5`                                                           | inverted panel                                           |
+| `--ink`                              | `#f4f2ff`                                                           | off-white ink                                            |
+| `--ink-muted`                        | `#a8a2c6`                                                           | body copy (8.9:1 on `--bg`)                              |
+| `--ink-faint`                        | `#8a84a2`                                                           | labels, meta (5.7:1 on `--bg`, 5.3:1 on `--surface-alt`) |
+| `--ink-inverse`                      | `#0b0b0a`                                                           | text on `--surface-inverse`                              |
+| `--border`                           | `rgb(244 242 255 / 14%)`                                            | hairlines                                                |
+| `--border-strong`                    | `rgb(244 242 255 / 30%)`                                            | framed controls                                          |
+| `--accent`                           | `#7b6bff`                                                           | blue-violet accent; dark text on it (5.0:1)              |
+| `--accent-strong`                    | `#b3a6ff`                                                           | accent as text/underline on dark (9.2:1)                 |
+| `--accent-soft`                      | `#1a1533`                                                           | deep blue-violet surface tint                            |
+| `--accent-contrast`                  | `#0b0b0a`                                                           | text/icon on `--accent`                                  |
+| `--accent-rgb`                       | `123 107 255`                                                       | for alpha mixing                                         |
+| `--focus-ring`                       | `#f4f2ff`                                                           | focus outline                                            |
+| `--overlay`                          | `rgb(7 7 12 / 72%)`                                                 | scrims                                                   |
+| `--image-tint`                       | `rgb(7 7 12 / 40%)`                                                 | tint over atmosphere photos                              |
+| `--media-ink`                        | `#f4f2ff`                                                           | text/icons over full-bleed photography                   |
+| `--media-ink-muted`                  | `rgb(244 242 255 / 72%)`                                            | secondary text over full-bleed photography               |
+| `--media-scrim`                      | `linear-gradient(to top, rgb(0 0 0 / 62%) 0%, rgb(0 0 0 / 0%) 72%)` | bottom-up scrim for captions over photos                 |
+| `--header-bg`                        | `rgb(7 7 12 / 88%)`                                                 | sticky header surface                                    |
+| `--selection-bg` / `--selection-ink` | `#7b6bff` / `#f4f2ff`                                               | text selection                                           |
 
 ### 3.3 Colour rules
 
@@ -110,6 +116,8 @@ hard-code hex values. The theme flips through `[data-theme='light'|'dark']` on
   `--shadow-soft`/`--shadow-lift`.
 - No colour transitions on theme change: the blind wipe hides the swap. Widgets
   may transition colour on hover only.
+- `--image-scrim` is a legacy alias of `--media-scrim`; new code uses the media
+  tokens.
 
 ## 4. Typography (summary — details in `typography.md`)
 
@@ -192,9 +200,11 @@ clamp(0.75rem, 1.6vw, 1.5rem)` applied per section with CSS Grid. The reference
 
 - **Catalogue and gallery photos stay in colour** (warm bamboo, wood, textiles —
   the palette is neutral precisely so these warm tones sing).
-- **Atmosphere photos** (hero, full-bleed statements, about-page imagery) may be
+- **Atmosphere photos** (hero, full-bleed statements, the day/night diptych) are
   monochrome via `.image-frame--mono` / `.photo-mono`, which apply
-  `--image-filter-mono`. Never desaturate a product-detail photo.
+  `--image-filter-mono`. The implemented split: the home hero and home concept
+  diptych are `.photo-mono`; collection rows, gallery, Instagram and showroom keep
+  their colour. Never desaturate a product-detail photo.
 - Real salon photography only, served from `public/images/**` through
   `next/image`; never hotlink Instagram. Provenance and credits live in
   `docs/content/image-credits.md`.
@@ -203,8 +213,12 @@ clamp(0.75rem, 1.6vw, 1.5rem)` applied per section with CSS Grid. The reference
     `--landscape` 4:3, `--wide` 16:9; override with `--frame-ratio`.
   - `.image-frame--matted` adds a `--space-2` paper passe-partout.
   - hover/focus scales the image 1.03 over `--dur-slow`; reduced motion disables.
-- Text over photos: white or paper ink with `--image-scrim` gradient if needed;
-  tracked micro-labels sit 16–24 px inset. Do not put Ukrainian/Belarusian long
+- Text over photos always uses the media tokens: `--media-ink` for primary
+  captions/labels, `--media-ink-muted` for secondary lines and `--media-scrim`
+  (via `.photo-scrim`) when the photograph needs a bottom-up gradient. Never
+  hard-code `#fff`/`#ffffff` locally — `--media-ink` is near-white in both themes
+  (#ffffff day, #f4f2ff night) so text matches the page's ink temperature.
+  Tracked micro-labels sit 16–24 px inset. Do not put long Russian/Belarusian
   words over busy photo areas.
 - Captions and alt text are content data in all three locales; never caption a
   photo as showing something it does not show.
@@ -229,7 +243,8 @@ Page and section authors build with these; class names are stable.
 | `.btn`                                                    | Pill, 44 px min height, outlined. Variants: `.btn--primary` (ink fill, accent on hover), `.btn--accent`, `.btn--ghost`, sizes `.btn--sm`/`.btn--lg`. |
 | `.link-underline`                                         | Rule that draws in from the left on hover/focus; `--static` keeps it visible; `--accent` colours it.                                                 |
 | `.image-frame`                                            | 1 px framed photo with ratio modifiers and hover zoom (see §7).                                                                                      |
-| `.photo-mono`, `.photo-scrim`                             | Atmosphere filters for full-bleed imagery.                                                                                                           |
+| `.photo-mono`, `.photo-scrim`                             | Atmosphere filters for full-bleed imagery; `.photo-scrim` applies `--media-scrim`.                                                                   |
+| `.media-ink`, `.media-ink-muted`                          | Text over full-bleed photography (`--media-ink` / `--media-ink-muted`).                                                                              |
 | `.reveal` (+ `.is-visible`)                               | Scroll-reveal state, armed by the `js` class; used by `Reveal.tsx`.                                                                                  |
 | `.visually-hidden`                                        | Screen-reader-only text (labels for icon controls).                                                                                                  |
 | `.no-scroll`                                              | Locks page scroll while the mobile menu is open.                                                                                                     |
@@ -241,17 +256,20 @@ Page and section authors build with these; class names are stable.
 - Files: `docs/design/logo.svg` (currentColor lockup), `logo-light.svg`
   (ink `#0B0B0A`, for light backgrounds), `logo-dark.svg` (`#FAF9F5`, for dark
   backgrounds), `logo-mark.svg` (mark only: window, slats, sun, crescent).
-- Live implementation: `src/components/ui/Logo.tsx` — the **localised brand
-  string from `common.brand`** is set in Playfair, last word italic; the mark is
-  the same geometry as the SVG.
+- Live implementation: `src/components/ui/Logo.tsx` — the fixed logotype
+  «День Ночь» is set in Playfair, last word italic; the mark is the same geometry
+  as the SVG. Per AGENTS.md brand policy the **wordmark stays Russian on every
+  locale** (it is a logotype, not translated copy); running copy and legal/contact
+  strings use the localised brand from `common.brand`.
 - Header lockup: mark 32 px + wordmark 17 px. Footer: mark up to 56 px +
   wordmark `clamp(2.25rem, 7.5vw, 6rem)`. Minimum mark size 20 px; below that use
   the mark without the wordmark.
 - Clear space: at least the height of the sun disc on all sides. Never stretch,
   outline, add colour (except currentColor/ink), or rotate the lockup.
-- The wordmark is a brand asset, not a translation: on every locale it renders
-  `common.brand` ("День Ночь" / "Дзень Ноч" / "Day Night") with the italic
-  last-word treatment.
+- The wordmark is a brand asset, not a translation: it always renders the
+  Russian «День Ночь» with the italic last-word treatment, including on the
+  Belarusian and English locales. Localised brand forms («Дзень Ноч» / "Day
+  Night") appear in copy, alt text, metadata and legal lines only.
 
 ### 8.3 Buttons and links
 
@@ -276,14 +294,38 @@ Page and section authors build with these; class names are stable.
 
 ### 8.5 Section patterns
 
-- **Numbered header** (`01` muted index above a serif title) for collections,
-  gallery, about and contacts.
-- **Editorial photo pair** (7/4 columns with vertical offset) for "selected
-  works".
-- **Index list** (rows separated by hairlines, index + serif label, hover reveals
-  a thumbnail) for the collections index.
-- **Facts table** (tiny uppercase label + large value + hairline) for production
-  times, materials, sizes.
+These are the patterns implemented by the page sections; reuse them instead of
+inventing new layouts.
+
+- **Numbered section header** — kicker `01 — САЛОН` on the left (accent slat
+  rule) and a counter on the right (`01 — 04`, `23 РАБОТЫ`), then the display/serif
+  title and a lead paragraph in the second column; closed by a hairline. Used by
+  every inner page hero and by the home sections.
+- **Two-tone manifesto** — a short Playfair statement with the second line in
+  italic `--ink-muted`, followed by two narrow body columns and a label/value row
+  (home manifesto). One per page.
+- **Editorial photo pair** — two photos with different ratios and a vertical
+  offset (home collections, home gallery preview, related works). Photos are
+  `.image-frame` children so hover zoom and 1 px framing stay consistent.
+- **Collection row** — `КОЛЛЕКЦИЯ 01` label, serif collection name, italic
+  Playfair tagline, body copy and an uppercase `ПОДРОБНЕЕ →` link beside a tall
+  portrait photo; rows are separated by wide whitespace (collections index).
+- **Numbered process/service list** — rows with a muted two-digit index, serif
+  title, small body and a hairline between rows (home process, about services);
+  the same row anatomy carries contact facts (contacts details).
+- **Typographic panel** — a photo-less card with a giant index number, a
+  `КОЛЛЕКЦИЯ` label and a product list at the bottom (home 04 card, collection
+  detail intro). Keeps a grid of otherwise photographic cards from feeling flat.
+- **Full-bleed diptych with overlaid labels** — two `.photo-mono` panels edge to
+  edge, labels and serif words in `--media-ink` over `--media-scrim`
+  (home concept: ДЕНЬ / НОЧЬ).
+- **Marquee strip** — uppercase tracked product names separated by accent
+  hairlines, duplicate track `aria-hidden` (home, under the hero).
+- **Filter chips row** — `ПОКАЗАТЬ` label, pill buttons with `aria-pressed` and a
+  `ПОКАЗАНО N ИЗ N` counter (gallery); active chip is the ink-filled pill.
+- **Surface-alt band** — feature/visit sections switch to `--surface-alt`
+  (home showroom, about showroom, contacts visit) to separate them from the paper
+  sections; never stack two surface-alt sections without a paper one between.
 
 ## 9. Motion
 
@@ -333,6 +375,8 @@ Tokens: `--ease-out: cubic-bezier(0.16, 1, 0.3, 1)`,
 - Use a hairline where another site would use a card.
 - Use the accent for a single rule or dot per view.
 - Keep the catalogue photos warm and in colour.
+- Put text on photography with `--media-ink` / `--media-ink-muted` and a
+  `--media-scrim`, never a local `#fff`.
 
 **Don't**
 
