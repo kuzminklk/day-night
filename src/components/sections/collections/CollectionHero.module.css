@@ -22,7 +22,7 @@
 	display: inline-flex;
 	align-items: center;
 	gap: var(--space-2);
-	min-block-size: 2.75rem;
+	min-block-size: var(--tap-target);
 	font-family: var(--font-body);
 	font-size: var(--fs-label);
 	font-weight: var(--fw-medium);
@@ -37,7 +37,7 @@
 	background-size: 100% var(--border-width);
 }
 
-.title {
+.titleBlock {
 	margin-block: var(--space-6) var(--space-7);
 }
 

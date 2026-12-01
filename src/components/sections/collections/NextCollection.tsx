@@ -2,6 +2,7 @@ import {Link} from '@/i18n/navigation';
 import type {Locale} from '@/i18n/routing';
 import {pick} from '@/content';
 import type {Collection} from '@/content';
+import Reveal from '@/components/ui/Reveal';
 import styles from './NextCollection.module.css';
 
 type NextCollectionProps = {
@@ -13,7 +14,7 @@ type NextCollectionProps = {
 /** Editorial link to the next collection, closing the page before the CTA. */
 export default function NextCollection({collection, locale, label}: NextCollectionProps) {
 	return (
-		<div className={`container ${styles.wrap}`}>
+		<Reveal className={`container ${styles.wrap}`}>
 			<span className={`label ${styles.label}`}>{label}</span>
 			<Link className={styles.link} href={`/collections/${collection.slug}`}>
 				<span className={`label ${styles.index}`} aria-hidden="true">
@@ -24,6 +25,6 @@ export default function NextCollection({collection, locale, label}: NextCollecti
 					→
 				</span>
 			</Link>
-		</div>
+		</Reveal>
 	);
 }

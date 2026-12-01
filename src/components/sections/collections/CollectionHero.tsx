@@ -3,6 +3,7 @@ import {Link} from '@/i18n/navigation';
 import type {Locale} from '@/i18n/routing';
 import {pick} from '@/content';
 import type {Collection} from '@/content';
+import Reveal from '@/components/ui/Reveal';
 import TypographicPanel from './TypographicPanel';
 import styles from './CollectionHero.module.css';
 
@@ -29,15 +30,17 @@ export default function CollectionHero({
 	return (
 		<section className={styles.hero}>
 			<div className="container">
-				<div className={styles.meta}>
+				<Reveal className={styles.meta}>
 					<Link className={styles.back} href="/collections">
 						<span aria-hidden="true">←</span>
 						<span className={`link-underline ${styles.backLabel}`}>{backLabel}</span>
 					</Link>
 					<span className="label">{label}</span>
-				</div>
-				<h1 className={styles.title}>{pick(locale, collection.title)}</h1>
-				<div className={styles.grid}>
+				</Reveal>
+				<Reveal className={styles.titleBlock} delay={80}>
+					<h1 className={styles.title}>{pick(locale, collection.title)}</h1>
+				</Reveal>
+				<Reveal className={styles.grid} delay={160}>
 					<p className={styles.tagline}>{pick(locale, collection.tagline)}</p>
 					<div className={styles.visual}>
 						{picture ? (
@@ -54,7 +57,7 @@ export default function CollectionHero({
 							<TypographicPanel collection={collection} locale={locale} variant="hero" />
 						)}
 					</div>
-				</div>
+				</Reveal>
 			</div>
 		</section>
 	);

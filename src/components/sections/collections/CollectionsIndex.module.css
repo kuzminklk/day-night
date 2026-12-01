@@ -20,6 +20,17 @@
 	margin-block: var(--space-6) var(--space-7);
 }
 
+/*
+ * On the narrowest phones the display floor (44 px) breaks «Свет, который можно
+ * настроить» into three lines with a two-word orphan in the middle. Stepping
+ * down to the statement size below 28 rem keeps the hero at two balanced lines.
+ */
+@media (max-width: 28rem) {
+	.heroTitle {
+		font-size: var(--fs-statement);
+	}
+}
+
 .heroLead {
 	margin-inline-start: auto;
 }

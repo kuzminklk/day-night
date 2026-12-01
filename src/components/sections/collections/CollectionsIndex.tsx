@@ -1,6 +1,7 @@
 import {getTranslations} from 'next-intl/server';
 import type {Locale} from '@/i18n/routing';
 import {getCollections} from '@/content';
+import Reveal from '@/components/ui/Reveal';
 import CollectionRow from './CollectionRow';
 import styles from './CollectionsIndex.module.css';
 
@@ -21,14 +22,14 @@ export default async function CollectionsIndex({locale}: CollectionsIndexProps) 
 	return (
 		<>
 			<section className={styles.hero}>
-				<div className="container">
+				<Reveal className="container">
 					<div className={styles.heroMeta}>
 						<p className="kicker">{t('hero.kicker')}</p>
 						{range ? <span className="label">{range}</span> : null}
 					</div>
-					<h1 className={`display ${styles.heroTitle}`}>{t('hero.title')}</h1>
+					<h1 className={styles.heroTitle}>{t('hero.title')}</h1>
 					<p className={`lead ${styles.heroLead}`}>{t('hero.lead')}</p>
-				</div>
+				</Reveal>
 			</section>
 
 			<section className={styles.catalogue}>
@@ -48,14 +49,14 @@ export default async function CollectionsIndex({locale}: CollectionsIndexProps) 
 
 			<section className={`section ${styles.more}`}>
 				<div className="container">
-					<div className={styles.moreHead}>
+					<Reveal className={styles.moreHead}>
 						<div>
 							<p className="kicker">{t('more.kicker')}</p>
 							<h2 className={`section-title ${styles.moreTitle}`}>{t('more.title')}</h2>
 						</div>
 						<p className={`lead ${styles.moreLead}`}>{t('more.lead')}</p>
-					</div>
-					<ul className={styles.moreList}>
+					</Reveal>
+					<Reveal as="ul" className={styles.moreList} delay={80}>
 						{moreItems.map((item, position) => (
 							<li key={item} className={styles.moreItem}>
 								<span className={`label ${styles.moreIndex}`}>
@@ -64,7 +65,7 @@ export default async function CollectionsIndex({locale}: CollectionsIndexProps) 
 								<span className={styles.moreName}>{item}</span>
 							</li>
 						))}
-					</ul>
+					</Reveal>
 				</div>
 			</section>
 		</>

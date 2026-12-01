@@ -1,4 +1,5 @@
 import {salon} from '@/content/salon';
+import Reveal from '@/components/ui/Reveal';
 import styles from './CollectionCta.module.css';
 
 type CollectionCtaProps = {
@@ -21,7 +22,7 @@ export default function CollectionCta({
 }: CollectionCtaProps) {
 	return (
 		<section className={`section ${styles.section}`}>
-			<div className="container">
+			<Reveal className="container">
 				<div className={styles.grid}>
 					<div className={styles.copy}>
 						<p className="kicker">{kicker}</p>
@@ -36,7 +37,7 @@ export default function CollectionCta({
 						<p className={`label ${styles.note}`}>{measurementLabel}</p>
 					</div>
 				</div>
-			</div>
+			</Reveal>
 		</section>
 	);
 }

@@ -20,7 +20,7 @@
 	display: inline-flex;
 	align-items: center;
 	flex: none;
-	min-block-size: 2.75rem;
+	min-block-size: var(--tap-target);
 	font-family: var(--font-body);
 	font-size: var(--fs-label);
 	font-weight: var(--fw-medium);

@@ -17,7 +17,7 @@
 	grid-template-columns: auto minmax(0, 1fr) auto;
 	align-items: baseline;
 	gap: var(--space-5);
-	min-block-size: 2.75rem;
+	min-block-size: var(--tap-target);
 	padding-block: var(--space-2);
 }
 
