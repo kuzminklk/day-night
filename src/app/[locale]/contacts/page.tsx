@@ -1,7 +1,6 @@
 import type {Metadata} from 'next';
 import {hasLocale} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
-import {notFound} from 'next/navigation';
 import {pick} from '@/content';
 import {images} from '@/content/images';
 import {salon} from '@/content/salon';
@@ -30,7 +29,6 @@ export async function generateMetadata({params}: ContactsPageProps): Promise<Met
 
 export default async function ContactsPage({params}: ContactsPageProps) {
 	const {locale: requested} = await params;
-	if (!hasLocale(routing.locales, requested)) notFound();
 	const locale = requested as Locale;
 	setRequestLocale(locale);
 
@@ -55,9 +53,9 @@ export default async function ContactsPage({params}: ContactsPageProps) {
 				unpLabel={t('details.unpLabel')}
 				externalLabel={t('details.external')}
 				photo={{
-					src: images.home.showroom.src,
-					width: images.home.showroom.width,
-					height: images.home.showroom.height,
+					src: images.home.contactsInterior.src,
+					width: images.home.contactsInterior.width,
+					height: images.home.contactsInterior.height,
 					alt: t('hero.photoAlt'),
 				}}
 				photoCaption={t('hero.photoCaption')}

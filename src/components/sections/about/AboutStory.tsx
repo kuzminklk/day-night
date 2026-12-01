@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Reveal from '@/components/ui/Reveal';
 import styles from './AboutStory.module.css';
 
 type AboutStoryPhoto = {
@@ -30,14 +31,14 @@ export default function AboutStory({
 		<section className={`section ${styles.story}`}>
 			<div className="container">
 				<div className={styles.layout}>
-					<div className={styles.text}>
+					<Reveal className={styles.text} delay={0}>
 						<p className="kicker">{kicker}</p>
 						<h2 className={styles.title}>{title}</h2>
 						<p className={styles.body}>{body}</p>
 						<p className={styles.body}>{body2}</p>
-					</div>
+					</Reveal>
 					{photo ? (
-						<figure className={styles.media}>
+						<Reveal as="figure" className={styles.media} delay={100}>
 							<div className={`image-frame ${styles.frame}`}>
 								<Image
 									src={photo.src}
@@ -49,7 +50,7 @@ export default function AboutStory({
 								/>
 							</div>
 							<figcaption className={`label ${styles.caption}`}>{photoCaption}</figcaption>
-						</figure>
+						</Reveal>
 					) : null}
 				</div>
 			</div>

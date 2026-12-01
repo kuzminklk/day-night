@@ -1,3 +1,4 @@
+import Reveal from '@/components/ui/Reveal';
 import {Link} from '@/i18n/navigation';
 import {salon} from '@/content/salon';
 import styles from './GalleryCta.module.css';
@@ -21,7 +22,7 @@ export default function GalleryCta({
 	return (
 		<section className={`section section--tight ${styles.cta}`}>
 			<div className="container">
-				<div className={styles.band}>
+				<Reveal className={styles.band} delay={0}>
 					<div className={styles.content}>
 						<p className="kicker">{kicker}</p>
 						<h2 className={styles.title}>{title}</h2>
@@ -36,7 +37,7 @@ export default function GalleryCta({
 							{collectionsLabel}
 						</Link>
 					</div>
-				</div>
+				</Reveal>
 			</div>
 		</section>
 	);

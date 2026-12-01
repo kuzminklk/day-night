@@ -1,7 +1,6 @@
 import type {Metadata} from 'next';
 import {hasLocale} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
-import {notFound} from 'next/navigation';
 import {getGallery, pick} from '@/content';
 import type {GalleryCategory} from '@/content/types';
 import {routing, type Locale} from '@/i18n/routing';
@@ -37,7 +36,6 @@ export async function generateMetadata({params}: GalleryPageProps): Promise<Meta
 
 export default async function GalleryPage({params}: GalleryPageProps) {
 	const {locale: requested} = await params;
-	if (!hasLocale(routing.locales, requested)) notFound();
 	const locale = requested as Locale;
 	setRequestLocale(locale);
 

@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Reveal from '@/components/ui/Reveal';
 import {Link} from '@/i18n/navigation';
 import {salon} from '@/content/salon';
 import styles from './AboutShowroom.module.css';
@@ -27,7 +28,7 @@ export default function AboutShowroom({
 		<section className={`section section--tight ${styles.showroom}`}>
 			<div className="container">
 				<div className={styles.band}>
-					<figure className={styles.media}>
+					<Reveal as="figure" className={styles.media} delay={0}>
 						<div className={`image-frame image-frame--portrait ${styles.frame}`}>
 							<Image
 								src={photo.src}
@@ -39,8 +40,8 @@ export default function AboutShowroom({
 							/>
 						</div>
 						<figcaption className={`label ${styles.caption}`}>{photoCaption}</figcaption>
-					</figure>
-					<div className={styles.content}>
+					</Reveal>
+					<Reveal className={styles.content} delay={100}>
 						<p className="kicker">{kicker}</p>
 						<h2 className={styles.title}>{title}</h2>
 						<p className={styles.text}>{text}</p>
@@ -53,7 +54,7 @@ export default function AboutShowroom({
 								{contactsLabel}
 							</Link>
 						</div>
-					</div>
+					</Reveal>
 				</div>
 			</div>
 		</section>
