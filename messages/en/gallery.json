@@ -1,0 +1,40 @@
+{
+	"gallery": {
+		"kicker": "Portfolio",
+		"title": "Gallery of works",
+		"lead": "Bamboo and wooden blinds, roller blinds and pleated blinds for skylights — plus the details you only see up close. Real photography from the salon.",
+		"count": "{count, plural, one {# work} other {# works}}",
+		"sourceNote": "All photographs come from the Day Night archive. Tap a frame to see it larger.",
+		"filters": {
+			"sectionTitle": "Works",
+			"ariaLabel": "Filter works by type",
+			"legend": "Show",
+			"all": "All works",
+			"bambooWood": "Bamboo and wood",
+			"rollerBlinds": "Roller blinds",
+			"plisseSkylight": "Pleated for skylights",
+			"details": "Details",
+			"result": "{shown} of {total} shown"
+		},
+		"card": {
+			"open": "Open photo: {title}"
+		},
+		"lightbox": {
+			"dialogLabel": "Photo viewer",
+			"close": "Close",
+			"prev": "Previous photo",
+			"next": "Next photo",
+			"counter": "{index} / {total}",
+			"instagram": "View on Instagram",
+			"external": "Opens in a new tab",
+			"hint": "Arrow keys to browse, Esc to close"
+		},
+		"cta": {
+			"kicker": "Free measurement",
+			"title": "Blinds chosen for your interior",
+			"text": "We come with samples, measure the openings and calculate the cost after measuring. Measurement in Volkovysk and the district is free.",
+			"call": "Call",
+			"collections": "View collections"
+		}
+	}
+}

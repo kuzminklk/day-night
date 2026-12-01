@@ -1,0 +1,106 @@
+/* Contact details: photo of the entrance beside a definition list of verified facts. */
+
+.layout {
+	display: grid;
+	grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+	gap: var(--space-8) var(--space-10);
+	align-items: start;
+}
+
+.media {
+	display: grid;
+	gap: var(--space-3);
+	margin: 0;
+}
+
+.frame {
+	inline-size: 100%;
+	--frame-ratio: 4 / 5;
+}
+
+.caption {
+	justify-self: start;
+}
+
+.info {
+	display: grid;
+	gap: var(--space-6);
+	justify-items: start;
+}
+
+.list {
+	display: grid;
+	inline-size: 100%;
+	border-block-start: var(--rule);
+}
+
+.row {
+	display: grid;
+	grid-template-columns: minmax(6rem, 9rem) minmax(0, 1fr);
+	gap: var(--space-4);
+	align-items: baseline;
+	padding-block: var(--space-4);
+	border-block-end: var(--rule);
+}
+
+.term {
+	padding-block-start: 0.15em;
+}
+
+.value {
+	margin: 0;
+	color: var(--ink);
+	font-size: var(--fs-body);
+	line-height: var(--lh-body);
+}
+
+.strong {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: 2.75rem;
+	font-family: var(--font-display);
+	font-size: var(--fs-h4);
+	font-weight: var(--fw-medium);
+	line-height: var(--lh-heading);
+	letter-spacing: var(--tracking-heading);
+	color: var(--ink);
+	overflow-wrap: anywhere;
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-3);
+}
+
+.phone {
+	font-variant-numeric: tabular-nums;
+}
+
+.visitNote {
+	color: var(--ink-muted);
+	font-size: var(--fs-small);
+}
+
+@media (max-width: 64rem) {
+	.layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.media {
+		max-inline-size: 34rem;
+	}
+}
+
+@media (max-width: 40rem) {
+	.row {
+		grid-template-columns: minmax(0, 1fr);
+		gap: var(--space-2);
+	}
+
+	.actions {
+		flex-direction: column;
+		align-items: stretch;
+		inline-size: 100%;
+	}
+}

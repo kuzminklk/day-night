@@ -1,0 +1,52 @@
+/* Closing call to action for the gallery. */
+
+.band {
+	display: grid;
+	grid-template-columns: minmax(0, 1.1fr) auto;
+	align-items: end;
+	gap: var(--space-6) var(--space-9);
+	padding: var(--space-8);
+	background: var(--surface-alt);
+	border: var(--rule);
+	border-radius: var(--radius-md);
+}
+
+.content {
+	display: grid;
+	gap: var(--space-4);
+	justify-items: start;
+}
+
+.title {
+	max-inline-size: 18ch;
+}
+
+.text {
+	max-inline-size: var(--measure);
+	color: var(--ink-muted);
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-3);
+}
+
+.phone {
+	font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 64rem) {
+	.band {
+		grid-template-columns: minmax(0, 1fr);
+		align-items: start;
+		padding: var(--space-6);
+	}
+}
+
+@media (max-width: 40rem) {
+	.actions {
+		flex-direction: column;
+		align-items: stretch;
+	}
+}

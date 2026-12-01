@@ -1,0 +1,35 @@
+/* Page opener for the about page. */
+
+.hero {
+	padding-block: calc(var(--section-y) * 0.8) calc(var(--section-y) * 0.55);
+}
+
+.top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-3) var(--space-6);
+	margin-block-end: var(--space-7);
+}
+
+.meta {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-3);
+}
+
+.metaRule {
+	inline-size: var(--space-6);
+	block-size: 1px;
+	background: var(--border-strong);
+}
+
+.title {
+	max-inline-size: 16ch;
+	margin-block-end: var(--space-6);
+}
+
+.rule {
+	margin-block-end: var(--space-6);
+}

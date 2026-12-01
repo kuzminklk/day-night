@@ -1,0 +1,105 @@
+{
+	"about": {
+		"hero": {
+			"kicker": "About the salon",
+			"title": "Curtains, curtain rods and blinds in Volkovysk",
+			"lead": "Day Night is a salon where light and privacy are chosen for every window: from bamboo blinds and roller blinds to pleated blinds for skylights and curtain rods.",
+			"metaCity": "Volkovysk",
+			"metaAddress": "4 Lenina St"
+		},
+		"story": {
+			"kicker": "Who we are",
+			"title": "A salon in Volkovysk",
+			"body": "Day Night is based at 4 Lenina St in Volkovysk. Here you can look at material samples, compare textures and choose a system for your window — from classic curtain rods to pleated blinds with a foil layer for full blackout.",
+			"body2": "First we visit you to measure and bring samples, then the products are made to the exact size of the opening and only then installed. If a roller blind is already in place but has lost its look, it can be repaired — we replace the fabric or the mechanism.",
+			"photoCaption": "Bamboo blinds: work by the salon"
+		},
+		"services": {
+			"kicker": "What we do",
+			"title": "From the first measurement to installation",
+			"items": {
+				"measure": {
+					"title": "Free measurement with samples",
+					"text": "We come to your site with material samples — in Volkovysk and the district."
+				},
+				"custom": {
+					"title": "Custom sizes",
+					"text": "We make blinds, curtains and curtain rods for non-standard openings and windows."
+				},
+				"make": {
+					"title": "Manufacturing",
+					"text": "Bamboo and wooden blinds are made to order: bamboo takes about 5 working days, wooden blinds up to 15."
+				},
+				"install": {
+					"title": "Installation",
+					"text": "We install the products and set up the mechanisms — from tilting slats to motorised systems."
+				},
+				"repair": {
+					"title": "Repair of roller blinds",
+					"text": "We replace the fabric and the mechanism of roller blinds that are already in your home."
+				}
+			}
+		},
+		"products": {
+			"kicker": "Range",
+			"title": "What the salon offers",
+			"items": {
+				"blinds": {
+					"title": "Bamboo and wooden blinds",
+					"text": "50 mm slats in natural tones; the standard maximum width is 240 cm, wider by arrangement."
+				},
+				"roller": {
+					"title": "Day-night roller blinds",
+					"text": "The Vuden, Balance and City collections, plus Neofugen screen roller blinds."
+				},
+				"plisse": {
+					"title": "Pleated blinds for skylights",
+					"text": "With a tension cable and side guides, magnetic holders and a foil layer for blackout."
+				},
+				"rods": {
+					"title": "Curtain rods",
+					"text": "Curtain rods of any size, track and ceiling systems, the Flat series and the motorised Grand system for openings up to 6 × 3 m."
+				},
+				"textiles": {
+					"title": "Home textiles",
+					"text": "Bed linen sets, pillows and blankets."
+				},
+				"repair": {
+					"title": "Repair of roller blinds",
+					"text": "We replace the fabric and the mechanism of roller blinds."
+				}
+			}
+		},
+		"process": {
+			"kicker": "How we work",
+			"title": "Four steps",
+			"steps": {
+				"measure": {
+					"title": "Measurement with samples",
+					"text": "We come free of charge, bring samples and take the measurements of the openings."
+				},
+				"choose": {
+					"title": "Choosing the system",
+					"text": "We pick the material, colour and control type for your task and interior."
+				},
+				"make": {
+					"title": "Manufacturing",
+					"text": "The products are made to order from the measurements taken."
+				},
+				"install": {
+					"title": "Installation",
+					"text": "We install, set up and check that the mechanisms work."
+				}
+			}
+		},
+		"showroom": {
+			"kicker": "The salon",
+			"title": "Come and see them in person",
+			"text": "Fabrics, slats and mechanisms are best judged in the salon: they look different in daylight and after dark. Address: 4 Lenina St, Volkovysk.",
+			"photoCaption": "Salon work: bamboo blinds",
+			"photoAlt": "Interior with bamboo blinds installed by the Day Night salon",
+			"call": "Call",
+			"contacts": "Contacts and map"
+		}
+	}
+}
