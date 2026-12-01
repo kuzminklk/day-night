@@ -1,9 +1,11 @@
 import type {Metadata} from 'next';
 import {routing, type Locale} from '@/i18n/routing';
+import {site} from './site';
 
 /**
  * Builds complete per-page metadata: localised title/description, canonical URL,
- * `hreflang` alternates (all locales plus `x-default`) and Open Graph URL.
+ * `hreflang` alternates (all locales plus `x-default`), Open Graph URL and the
+ * shared social card image.
  *
  * `path` is the route below the locale, e.g. '' for the home page,
  * 'collections' or 'collections/bamboo-wood'.
@@ -34,6 +36,14 @@ export function pageMetadata({
 			url,
 			title,
 			description,
+			images: [
+				{
+					url: site.ogImage,
+					width: site.ogImageWidth,
+					height: site.ogImageHeight,
+					alt: title,
+				},
+			],
 		},
 	};
 }

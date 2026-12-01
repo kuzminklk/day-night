@@ -42,12 +42,13 @@ Version Control: Git, GitHub
 
 Developed using DeepSeek Harness with the 4.1 Flash Max model.
 
-1. Collected the salon's public Instagram profile and its 60 newest posts; curated
-   and resized 38 photographic derivatives from nine posts
+1. Collected the salon's public Instagram profile and its 144 newest posts; curated
+   and resized 42 photographic derivatives from eleven posts
 2. Analysed the VORSE luxury-real-estate reference and derived the editorial
    design language, typography and the day/night palette
 3. Implemented the trilingual Next.js application: routing, per-namespace message
-   catalogues, content model, SEO metadata, JSON-LD, sitemap, robots, manifest
+   catalogues, content model, SEO metadata, JSON-LD, sitemap, robots, manifest and
+   a trilingual styled 404 (ADR 0008)
 4. Built the blinds-style theme switcher, the header/footer shell and both themes
 5. Built the home page, four collection pages, the filterable gallery with a
    lightbox, the about page and the contacts page

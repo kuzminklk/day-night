@@ -43,6 +43,8 @@ does not display them as live statistics.
 | Roller blinds collection «Фабилайн» | `DTkkjp1iFqA` |
 | Screen roller blinds by «Неофьюжен» | `DeOhuBpCIn0` |
 | Roller blinds repair: new fabric and mechanism | `DR2lzmJCJsN` |
+| Day-night roller blinds suit high windows at home and at work | `DMu4VgTI_bK` |
+| Isotra cassette blinds do not damage the window reveal | `DKbe_s9Id40` |
 | Pleated blinds and гофре for skylights, wire and side guides, magnets, foil layer | `DdVo-1FiIpq`, `DcgJQsFiMcq`, `DTfVG8uiO1P` |
 | Cassette blinds «Исотра» (Czech technology) | `Dd89TSkIw33`, `DeZWE0lo7VF`, `DXHWNRliNDE` |
 | Vertical blinds | `DbVic8nIegf` |

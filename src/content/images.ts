@@ -13,6 +13,8 @@ export const images = {
 		conceptNight: {src: '/images/home/concept-night.jpg', width: 1080, height: 1343},
 		processDetail: {src: '/images/home/process-detail.jpg', width: 1080, height: 1343},
 		showroom: {src: '/images/home/showroom.jpg', width: 1080, height: 1440},
+		aboutInterior: {src: '/images/home/about-interior.jpg', width: 1080, height: 1440},
+		contactsInterior: {src: '/images/home/contacts-interior.jpg', width: 1080, height: 1440},
 	},
 	collections: {
 		blinds: {src: '/images/collections/blinds.jpg', width: 1168, height: 1465},

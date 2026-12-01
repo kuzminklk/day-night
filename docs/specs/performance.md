@@ -25,7 +25,9 @@
 
 ## Budgets
 
-- Initial JS for a content page should stay under ~120 KB gzipped.
+- Initial JS for a content page should stay under ~200 KB gzipped. The React 19
+  and Next.js 16 runtime baseline is ~170 KB; anything above 200 KB means an
+  unintended client dependency was added.
 - LCP on a mid-range mobile connection under 2.5 s on the home page.
 - No cumulative layout shift from media or fonts.
 
