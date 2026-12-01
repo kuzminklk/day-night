@@ -1,0 +1,89 @@
+/*
+ * Catalogue index composition: oversized statement hero, then the rows built by
+ * CollectionRow, then the "Also at the salon" band on the alternate surface.
+ */
+
+.hero {
+	padding-block: var(--space-9) var(--space-8);
+}
+
+.heroMeta {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-4);
+	padding-block-end: var(--space-5);
+	border-block-end: var(--rule);
+}
+
+.heroTitle {
+	margin-block: var(--space-6) var(--space-7);
+}
+
+.heroLead {
+	margin-inline-start: auto;
+}
+
+.catalogue {
+	border-block-start: var(--rule);
+}
+
+.more {
+	border-block-start: var(--rule-strong);
+	background: var(--surface-alt);
+}
+
+.moreHead {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-5);
+}
+
+.moreTitle {
+	margin-block-start: var(--space-5);
+}
+
+.moreLead {
+	color: var(--ink-muted);
+}
+
+.moreList {
+	margin-block-start: var(--space-8);
+	border-block-start: var(--rule-strong);
+}
+
+.moreItem {
+	display: flex;
+	align-items: baseline;
+	gap: var(--space-5);
+	padding-block: var(--space-5);
+	border-block-end: var(--rule);
+}
+
+.moreIndex {
+	flex: none;
+}
+
+.moreName {
+	font-family: var(--font-display);
+	font-size: var(--fs-h3);
+	line-height: var(--lh-heading);
+	letter-spacing: var(--tracking-heading);
+	text-wrap: balance;
+}
+
+@media (min-width: 64rem) {
+	.hero {
+		padding-block: var(--space-10) var(--space-9);
+	}
+
+	.moreHead {
+		grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+		align-items: end;
+		gap: var(--space-9);
+	}
+
+	.moreLead {
+		margin-inline-start: 0;
+	}
+}

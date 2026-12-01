@@ -1,0 +1,92 @@
+/*
+ * One collection of the catalogue index: a tall photo (or the typographic
+ * stand-in) beside the editorial text block. Rows alternate sides on wide
+ * viewports; the visual always comes first in the source order.
+ */
+
+.row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-6);
+	padding-block: var(--space-8);
+	border-block-start: var(--rule);
+}
+
+.visual {
+	min-inline-size: 0;
+}
+
+.body {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-4);
+}
+
+.title {
+	text-wrap: balance;
+}
+
+.tagline {
+	font-family: var(--font-display);
+	font-style: italic;
+	font-size: var(--fs-h3);
+	line-height: var(--lh-heading);
+	letter-spacing: var(--tracking-heading);
+	color: var(--ink-muted);
+	text-wrap: balance;
+}
+
+.description {
+	max-inline-size: var(--measure);
+	color: var(--ink-muted);
+}
+
+/* 44 px tall hit area (WCAG 2.2 target size); the rule stays on the label. */
+.link {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-2);
+	min-block-size: 2.75rem;
+	margin-block-start: var(--space-3);
+	font-size: var(--fs-small);
+	font-weight: var(--fw-semibold);
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+}
+
+.arrow {
+	display: inline-block;
+	transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.link:hover .arrow,
+.link:focus-visible .arrow {
+	transform: translateX(var(--space-2));
+}
+
+.link:hover .linkLabel,
+.link:focus-visible .linkLabel {
+	background-size: 100% var(--border-width);
+}
+
+@media (min-width: 64rem) {
+	.row {
+		grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+		gap: var(--space-9);
+		align-items: center;
+		padding-block: var(--space-9);
+	}
+
+	.reversed {
+		grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+	}
+
+	.reversed .visual {
+		order: 2;
+	}
+
+	.reversed .body {
+		order: 1;
+	}
+}

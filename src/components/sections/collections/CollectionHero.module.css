@@ -1,0 +1,77 @@
+/*
+ * Detail hero. The title spans the full container at display scale; the photo
+ * (or the typographic panel) sits in a tall right-hand column with the tagline
+ * anchored to its baseline on the left.
+ */
+
+.hero {
+	padding-block: var(--space-7) var(--space-8);
+}
+
+.meta {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-4);
+	padding-block-end: var(--space-5);
+	border-block-end: var(--rule);
+}
+
+/* Same micro-label look as .label, but as a 44 px tall inline-flex target. */
+.back {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-2);
+	min-block-size: 2.75rem;
+	font-family: var(--font-body);
+	font-size: var(--fs-label);
+	font-weight: var(--fw-medium);
+	line-height: var(--lh-label);
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--ink-muted);
+}
+
+.back:hover .backLabel,
+.back:focus-visible .backLabel {
+	background-size: 100% var(--border-width);
+}
+
+.title {
+	margin-block: var(--space-6) var(--space-7);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-6);
+	align-items: end;
+}
+
+.tagline {
+	max-inline-size: var(--measure);
+	padding-block-start: var(--space-4);
+	border-block-start: var(--rule);
+	font-family: var(--font-display);
+	font-style: italic;
+	font-size: var(--fs-h3);
+	line-height: var(--lh-heading);
+	letter-spacing: var(--tracking-heading);
+	color: var(--ink-muted);
+	text-wrap: balance;
+}
+
+.visual {
+	min-inline-size: 0;
+}
+
+@media (min-width: 64rem) {
+	.hero {
+		padding-block: var(--space-8) var(--space-9);
+	}
+
+	.grid {
+		grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+		gap: var(--space-9);
+	}
+}

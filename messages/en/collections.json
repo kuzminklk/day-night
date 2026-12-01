@@ -1,0 +1,36 @@
+{
+	"collections": {
+		"meta": {
+			"title": "Collections",
+			"description": "Day Night collections in Volkovysk: bamboo and wooden blinds, day-night roller blinds, pleated blinds for skylights and window curtain rods. Free measurement with samples, manufacture and installation."
+		},
+		"hero": {
+			"kicker": "Collections",
+			"title": "Light you can shape",
+			"lead": "Four Day Night collections, from warm bamboo and day-night roller blinds to pleated blinds for skylights and motorised curtain rods. We match the material to your interior, bring samples to a free measurement and install everything for you."
+		},
+		"collectionLabel": "Collection {index}",
+		"more": {
+			"kicker": "Also at the salon",
+			"title": "More than four collections",
+			"lead": "These pieces can be ordered on their own or together with a collection.",
+			"items": [
+				"Roman blinds",
+				"Isotra cassette blinds",
+				"Vertical blinds",
+				"Home textiles: bed linen, pillows and blankets",
+				"Roller blind repair and fabric replacement"
+			]
+		},
+		"detail": {
+			"productsTitle": "What's included",
+			"featuresTitle": "Highlights",
+			"factsTitle": "Details",
+			"relatedTitle": "Work and details",
+			"ctaKicker": "Measurement",
+			"ctaTitle": "We bring the samples and measure your window",
+			"ctaText": "Measurement is free. We show the materials, help you choose and quote after measuring. We handle manufacture and installation.",
+			"next": "Next collection"
+		}
+	}
+}
