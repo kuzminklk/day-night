@@ -13,3 +13,4 @@ record when the decision changes; never rewrite history silently.
 | [0005](0005-static-site-no-backend.md) | Static marketing site with no backend, no forms, no tracking |
 | [0006](0006-message-catalogues-per-namespace.md) | Message catalogues split per namespace |
 | [0007](0007-image-derivatives-from-instagram.md) | Committed image derivatives from Instagram photography |
+| [0008](0008-global-not-found-document.md) | Localized 404 through the global-not-found document |

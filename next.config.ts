@@ -4,6 +4,11 @@ import type {NextConfig} from 'next';
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 
 const nextConfig: NextConfig = {
+	experimental: {
+		// The root layout lives in the [locale] dynamic segment, so unmatched
+		// routes are rendered by src/app/global-not-found.tsx.
+		globalNotFound: true,
+	},
 	// Allows parallel dev/build processes in the shared workspace.
 	distDir: process.env.NEXT_DIST_DIR ?? '.next',
 	reactStrictMode: true,

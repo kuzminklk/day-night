@@ -14,9 +14,10 @@ and `en`; `ru` is the default locale and `/` redirects to `/ru`.
 | `/{locale}/about` | About | The salon and how it works |
 | `/{locale}/contacts` | Contacts | Address, phone, map link, Instagram, UNP |
 
-Unknown paths inside a locale fall through `/[locale]/[...rest]` to the localized
-404 page. There is no index route at the top level: the middleware redirects to
-the default locale.
+There is no index route at the top level: the middleware redirects to the default
+locale. Unknown paths under a locale (and unknown collection slugs) are unmatched
+routes rendered by `src/app/global-not-found.tsx` — a trilingual, styled 404
+document with one home link per locale (ADR 0008).
 
 ## Page composition
 

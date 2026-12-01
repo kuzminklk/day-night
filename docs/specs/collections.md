@@ -27,7 +27,8 @@
 
 - Content comes from `src/content/collections.ts`; pages do not duplicate it.
 - No prices. Every fact is traceable to `docs/content/sources.md`.
-- Unknown slugs return the localized 404 page.
+- Unknown slugs are unmatched routes (the route sets `dynamicParams = false`) and
+  return the trilingual global 404 document with HTTP 404.
 - All routes are statically generated for all locales × collection slugs.
 
 ## Acceptance criteria
