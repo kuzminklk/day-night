@@ -97,7 +97,9 @@ Line heights and tracking:
   indices, navigation, locale switch, buttons, form-like rows, meta, legal lines,
   phone number in the header.
 - Never set more than 62 ch of running text in Playfair.
-- Never use Playfair below 28 px except the wordmark and the footer phone.
+- Never use Playfair below 20 px except the wordmark and the footer phone; the
+  only sanctioned small-serif role is the italic collection tagline at
+  `--fs-h3`/`--fs-h4`.
 - Never letterspace Playfair lowercase; only uppercase wordmark gets
   `letter-spacing: 0.05em`.
 

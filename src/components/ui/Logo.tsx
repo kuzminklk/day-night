@@ -1,29 +1,39 @@
 /**
- * «День Ночь» / «Day Night» wordmark and blinds/sun-moon mark.
+ * «День Ночь» wordmark and blinds/sun-moon mark.
  *
- * The brand string comes from the message catalogue (`common.brand`) so it is
- * localisable: the last word is set in Playfair Display italic, echoing the
- * day (upright) / night (italic) idea. Sizing is controlled from the parent via
- * CSS custom properties:
+ * AGENTS.md brand policy: the wordmark stays the Russian «День Ночь» on every
+ * locale (it is a logotype, not translated copy); running copy and legal/contact
+ * strings use the localised brand from `common.brand`. The last word is set in
+ * Playfair Display italic, echoing the day (upright) / night (italic) idea.
+ *
+ * Sizing is controlled from the parent via CSS custom properties:
  *   --logo-mark, --logo-word-size, --logo-gap, --logo-secondary-size.
  *
  * Visual reference: docs/design/logo.svg (the full lockup asset for print,
  * social and e-mail use). This component renders the same geometry with live
- * text so that it stays crisp and translatable.
+ * text so that it stays crisp.
  */
 
 type LogoVariant = 'compact' | 'full' | 'mark';
 
+/** The wordmark is always the Russian logotype (AGENTS.md brand policy). */
+export const LOGO_WORDMARK = 'День Ночь';
+
 export type LogoProps = {
-	/** Localised brand name, e.g. "День Ночь" or "Day Night". */
-	brand: string;
+	/** Wordmark override. Defaults to the fixed Russian logotype. */
+	brand?: string;
 	/** Optional secondary line under the wordmark, e.g. a descriptor. */
 	secondary?: string;
 	variant?: LogoVariant;
 	className?: string;
 };
 
-export default function Logo({brand, secondary, variant = 'compact', className}: LogoProps) {
+export default function Logo({
+	brand = LOGO_WORDMARK,
+	secondary,
+	variant = 'compact',
+	className,
+}: LogoProps) {
 	const words = brand.trim().split(/\s+/);
 	const primary = words.length > 1 ? words.slice(0, -1).join(' ') : brand.trim();
 	const accent = words.length > 1 ? words[words.length - 1] : '';

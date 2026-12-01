@@ -584,7 +584,16 @@ hr {
 	position: absolute;
 	inset: 0;
 	pointer-events: none;
-	background: var(--image-scrim);
+	background: var(--media-scrim);
+}
+
+/* Text over full-bleed photography: use these instead of local #fff values. */
+.media-ink {
+	color: var(--media-ink);
+}
+
+.media-ink-muted {
+	color: var(--media-ink-muted);
 }
 
 /* ── Scroll reveal (paired with src/components/ui/Reveal.tsx) ───────────── */

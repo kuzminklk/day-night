@@ -37,6 +37,10 @@
 	--focus-ring: #0b0b0a;
 	--overlay: rgb(11 11 10 / 55%);
 	--image-tint: rgb(11 11 10 / 18%);
+	/* Text and scrim over full-bleed photography (identical role in both themes) */
+	--media-ink: #ffffff;
+	--media-ink-muted: rgb(255 255 255 / 78%);
+	--media-scrim: linear-gradient(to top, rgb(0 0 0 / 58%) 0%, rgb(0 0 0 / 0%) 72%);
 	--header-bg: rgb(250 249 245 / 88%);
 	--selection-bg: #f2c200;
 	--selection-ink: #0b0b0a;
@@ -67,6 +71,10 @@
 	--focus-ring: #f4f2ff;
 	--overlay: rgb(7 7 12 / 72%);
 	--image-tint: rgb(7 7 12 / 40%);
+	/* Text and scrim over full-bleed photography */
+	--media-ink: #f4f2ff;
+	--media-ink-muted: rgb(244 242 255 / 72%);
+	--media-scrim: linear-gradient(to top, rgb(0 0 0 / 62%) 0%, rgb(0 0 0 / 0%) 72%);
 	--header-bg: rgb(7 7 12 / 88%);
 	--selection-bg: #7b6bff;
 	--selection-ink: #f4f2ff;
@@ -161,7 +169,8 @@
 
 	/* ── Imagery ────────────────────────────────────────────────────────── */
 	--image-filter-mono: grayscale(1) contrast(1.06) brightness(0.97);
-	--image-scrim: linear-gradient(to top, rgb(0 0 0 / 55%) 0%, rgb(0 0 0 / 0%) 62%);
+	/* Kept as an alias for existing sections; --media-scrim is the canonical token. */
+	--image-scrim: var(--media-scrim);
 	--header-blur: 14px;
 
 	/* ── Z-index ────────────────────────────────────────────────────────── */
