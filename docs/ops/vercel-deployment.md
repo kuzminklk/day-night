@@ -18,6 +18,18 @@ The project was created through the Composio **Vercel** MCP toolkit
 explicitly with `VERCEL_CREATE_NEW_DEPLOYMENT` using the GitHub source
 (`repoId` 1479929676, `ref` `main`).
 
+## Deployment history
+
+| Date | Deployment | Result |
+| --- | --- | --- |
+| 2026-12-02 | `dpl_91hSSTBsXcopzke9TfaHcjrYHGa3` | production READY, aliased to https://day-night-nu.vercel.app |
+
+The first attempt (`dpl_EAzun2iGDGRSBdHRjBWRauLrbzGN`) failed on the Vercel
+build step because pnpm 11 reports install scripts it does not run as a failed
+install. `pnpm-workspace.yaml` now declares `sharp`, `@swc/core` and
+`@parcel/watcher` build scripts as deliberately skipped (`allowBuilds: false`);
+those packages ship prebuilt binaries, so nothing is compiled.
+
 ## Required configuration
 
 - Build command: `pnpm build` (default).
