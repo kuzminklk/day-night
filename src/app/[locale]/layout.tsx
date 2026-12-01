@@ -1,11 +1,11 @@
 import type {Metadata, Viewport} from 'next';
-import {Manrope, Playfair_Display} from 'next/font/google';
 import {NextIntlClientProvider, hasLocale} from 'next-intl';
 import {getMessages, getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import {routing, type Locale} from '@/i18n/routing';
 import {buildBusinessJsonLd} from '@/lib/jsonld';
 import {site} from '@/lib/site';
+import {fontVariables} from '@/lib/fonts';
 import SiteHeader from '@/components/layout/SiteHeader/SiteHeader';
 import SiteFooter from '@/components/layout/SiteFooter/SiteFooter';
 import {ThemeScript} from '@/components/theme/ThemeScript';
@@ -15,21 +15,6 @@ type LocaleLayoutProps = {
 	children: React.ReactNode;
 	params: Promise<{locale: string}>;
 };
-
-const playfair = Playfair_Display({
-	subsets: ['latin', 'cyrillic'],
-	weight: ['400', '500', '600', '700', '800', '900'],
-	style: ['normal', 'italic'],
-	variable: '--font-playfair',
-	display: 'swap',
-});
-
-const manrope = Manrope({
-	subsets: ['latin', 'cyrillic'],
-	weight: ['300', '400', '500', '600', '700'],
-	variable: '--font-manrope',
-	display: 'swap',
-});
 
 const ogLocales: Record<Locale, string> = {
 	ru: 'ru_RU',
@@ -118,7 +103,7 @@ export default async function LocaleLayout({children, params}: LocaleLayoutProps
 	return (
 		<html
 			lang={locale}
-			className={`${playfair.variable} ${manrope.variable}`}
+			className={fontVariables}
 			suppressHydrationWarning
 		>
 			<head>

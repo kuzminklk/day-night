@@ -17,9 +17,11 @@ registry entry in `src/content/images.ts` and the row below, then rebuild.
 | `/images/home/concept-day.jpg` | https://www.instagram.com/p/DanVJdcCKsj/ |
 | `/images/home/concept-night.jpg` | https://www.instagram.com/p/Dda98fwCCVL/ |
 | `/images/home/process-detail.jpg` | https://www.instagram.com/p/Dda98fwCCVL/ |
-| `/images/home/showroom.jpg` | https://www.instagram.com/p/DdTZOudCAle/ |
+| `/images/home/showroom.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
+| `/images/home/about-interior.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
+| `/images/home/contacts-interior.jpg` | https://www.instagram.com/p/DdTZOudCAle/ |
 | `/images/collections/blinds.jpg` | https://www.instagram.com/p/DanVJdcCKsj/ |
-| `/images/collections/roller-blinds.jpg` | https://www.instagram.com/p/DanVJdcCKsj/ |
+| `/images/collections/roller-blinds.jpg` | https://www.instagram.com/p/DMu4VgTI_bK/ |
 | `/images/collections/plisse.jpg` | https://www.instagram.com/p/DdVo-1FiIpq/ |
 | `/images/gallery/bamboo-kitchen.jpg` | https://www.instagram.com/p/Dda98fwCCVL/ |
 | `/images/gallery/bamboo-bedroom.jpg` | https://www.instagram.com/p/Dda98fwCCVL/ |
@@ -43,13 +45,15 @@ registry entry in `src/content/images.ts` and the row below, then rebuild.
 | `/images/gallery/wood-bright.jpg` | https://www.instagram.com/p/DdTZOudCAle/ |
 | `/images/gallery/bamboo-hardware.jpg` | https://www.instagram.com/p/Dda98fwCCVL/ |
 | `/images/gallery/wood-half-open.jpg` | https://www.instagram.com/p/DdTZOudCAle/ |
-| `/images/gallery/roller-office.jpg` | https://www.instagram.com/p/DdYyA8PCDIO/ |
+
 | `/images/instagram/post-screen.jpg` | https://www.instagram.com/p/DeOhuBpCIn0/ |
 | `/images/instagram/post-bamboo.jpg` | https://www.instagram.com/p/Dda98fwCCVL/ |
 | `/images/instagram/post-office.jpg` | https://www.instagram.com/p/DdTZOudCAle/ |
 | `/images/instagram/post-bamboo-office.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
 | `/images/instagram/post-questions.jpg` | https://www.instagram.com/p/DanVJdcCKsj/ |
 | `/images/instagram/post-rods.jpg` | https://www.instagram.com/p/DZKit6yIorJ/ |
+| `/images/gallery/roller-day-night.jpg` | https://www.instagram.com/p/DMu4VgTI_bK/ |
+| `/images/gallery/roller-cassette.jpg` | https://www.instagram.com/p/DKbe_s9Id40/ |
 | `/og/og.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
 
 The Open Graph image `/og/og.jpg` is a 1200 × 630 crop of the living-room photograph`

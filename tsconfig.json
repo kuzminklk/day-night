@@ -32,9 +32,25 @@
     "next-env.d.ts",
     "**/*.ts",
     "**/*.tsx",
-    ".next/types/**/*.ts"
+    ".next/types/**/*.ts",
+    ".next-lead/types/**/*.ts",
+    ".next-lead/dev/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    ".next-qa/types/**/*.ts",
+    ".next-qa/dev/types/**/*.ts",
+    ".next-design/types/**/*.ts",
+    ".next-design/dev/types/**/*.ts",
+    ".next-home/types/**/*.ts",
+    ".next-home/dev/types/**/*.ts",
+    ".next-collections/types/**/*.ts",
+    ".next-collections/dev/types/**/*.ts",
+    ".next-gallery/types/**/*.ts",
+    ".next-gallery/dev/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    ".next",
+    "/.next-*",
+    "**/.next-*"
   ]
 }

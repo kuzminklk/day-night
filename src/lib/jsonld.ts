@@ -9,12 +9,13 @@ import type {Locale} from '@/i18n/routing';
 export function buildBusinessJsonLd(locale: Locale) {
 	const address = salon.address[locale];
 	const [street, city] = address.split(', ');
+	const businessName = salon.nameLocalized[locale];
 
 	return {
 		'@context': 'https://schema.org',
 		'@type': 'HomeGoodsStore',
 		'@id': `${site.url}/#business`,
-		name: locale === 'en' ? salon.nameEn : salon.name,
+		name: businessName,
 		description:
 			locale === 'ru'
 				? 'Салон штор, карнизов и жалюзи в Волковыске.'

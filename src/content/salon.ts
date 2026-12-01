@@ -9,6 +9,12 @@ export const salon = {
 	/** The brand is a proper noun and stays in Russian in all locales. */
 	name: 'День Ночь',
 	nameEn: 'Day Night',
+	/** Localised brand used in running copy, metadata and structured data. */
+	nameLocalized: {
+		ru: 'День Ночь',
+		be: 'Дзень Ноч',
+		en: 'Day Night',
+	} satisfies Localized,
 	legalName: 'Салон «День Ночь»',
 	unp: '590112702',
 	phone: '+375 29 786 19 56',
