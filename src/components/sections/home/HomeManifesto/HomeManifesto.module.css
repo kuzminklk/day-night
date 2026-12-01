@@ -1,0 +1,105 @@
+/*
+ * Statement, two-column body and a three-part promise row separated by
+ * hairlines. Whitespace is the point: no photography in this section.
+ */
+.manifesto {
+	background: var(--bg);
+}
+
+.body {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	column-gap: var(--gutter);
+	row-gap: var(--space-6);
+	margin-block-start: clamp(2.5rem, 6vw, 5rem);
+}
+
+.lead {
+	grid-column: 1 / span 5;
+}
+
+.text {
+	grid-column: 7 / span 6;
+	display: flex;
+	flex-direction: column;
+	gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.text p {
+	max-inline-size: 54ch;
+	color: var(--ink-muted);
+}
+
+.footer {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-4);
+	padding-block-start: var(--space-4);
+	border-block-start: var(--rule);
+}
+
+.address {
+	color: var(--ink-muted);
+}
+
+.principles {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--gutter);
+	margin: clamp(3rem, 7vw, 6rem) 0 0;
+	padding-block-start: clamp(1.5rem, 3vw, 2rem);
+	border-block-start: var(--rule-strong);
+}
+
+.principle {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+}
+
+.principleLabel {
+	margin: 0;
+}
+
+.principleValue {
+	font-family: var(--font-display);
+	font-size: var(--fs-h3);
+	font-weight: var(--fw-regular);
+	line-height: var(--lh-display);
+	letter-spacing: var(--tracking-display);
+	color: var(--ink);
+}
+
+@media (max-width: 60rem) {
+	.lead,
+	.text {
+		grid-column: 1 / -1;
+	}
+
+	.principles {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0;
+	}
+
+	.principle {
+		flex-direction: row;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: var(--space-5);
+		padding-block: var(--space-5);
+		border-block-start: var(--rule);
+	}
+
+	.principle:first-child {
+		border-block-start: 0;
+	}
+}
+
+/* 44 px touch target for the inline "about the salon" link. */
+.footer :global(a) {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: var(--tap-target);
+}

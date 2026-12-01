@@ -1,0 +1,72 @@
+/*
+ * A full-bleed ink ribbon between hero and manifesto: the monochrome band
+ * carries the product words, and each delimiter is a tiny accent slat — the
+ * blinds motif at its smallest. The marquee needs a longer loop than the motion
+ * tokens provide, so it keeps one local duration custom property.
+ */
+.marquee {
+	--marquee-duration: 42s;
+	overflow: hidden;
+	background: var(--ink);
+	color: var(--bg);
+	border-block: var(--rule);
+}
+
+.track {
+	display: flex;
+	inline-size: max-content;
+	animation: marquee-scroll var(--marquee-duration) linear infinite;
+}
+
+.marquee:hover .track {
+	animation-play-state: paused;
+}
+
+.list {
+	display: flex;
+	align-items: center;
+	margin: 0;
+	padding: var(--space-4) 0;
+	list-style: none;
+}
+
+.item {
+	display: flex;
+	align-items: center;
+	white-space: nowrap;
+	font-family: var(--font-body);
+	font-size: var(--fs-label);
+	font-weight: var(--fw-medium);
+	letter-spacing: var(--tracking-label);
+	line-height: var(--lh-label);
+	text-transform: uppercase;
+}
+
+.item::after {
+	content: '';
+	flex: none;
+	inline-size: 2px;
+	block-size: 1.1em;
+	margin-inline: clamp(1rem, 2.5vw, 2.5rem);
+	background: var(--accent);
+}
+
+@keyframes marquee-scroll {
+	to {
+		transform: translateX(-50%);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.track {
+		animation: none;
+	}
+
+	.duplicate {
+		display: none;
+	}
+
+	.marquee {
+		overflow-x: auto;
+	}
+}
