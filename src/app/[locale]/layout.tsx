@@ -58,18 +58,22 @@ export async function generateMetadata({
 	if (!hasLocale(routing.locales, requested)) return {};
 	const locale = requested as Locale;
 	const t = await getTranslations({locale, namespace: 'meta'});
+	const brand = (await getTranslations({locale, namespace: 'common'}))('brand');
 	const title = t('title');
 	const description = t('description');
 
 	return {
 		metadataBase: new URL(site.url),
-		title: {default: title, template: `%s — ${site.name}`},
+		title: {default: title, template: `%s — ${brand}`},
 		description,
 		applicationName: site.name,
 		formatDetection: {telephone: false, address: false, email: false},
 		alternates: {
 			canonical: `/${locale}`,
-			languages: Object.fromEntries(routing.locales.map((item) => [item, `/${item}`])),
+			languages: Object.fromEntries([
+				...routing.locales.map((item) => [item, `/${item}`]),
+				['x-default', `/${routing.defaultLocale}`],
+			]),
 		},
 		openGraph: {
 			type: 'website',

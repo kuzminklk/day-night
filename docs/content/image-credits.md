@@ -50,3 +50,7 @@ registry entry in `src/content/images.ts` and the row below, then rebuild.
 | `/images/instagram/post-bamboo-office.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
 | `/images/instagram/post-questions.jpg` | https://www.instagram.com/p/DanVJdcCKsj/ |
 | `/images/instagram/post-rods.jpg` | https://www.instagram.com/p/DZKit6yIorJ/ |
+| `/og/og.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
+
+The Open Graph image `/og/og.jpg` is a 1200 × 630 crop of the living-room photograph`
+from the post above, generated from the same derivative pipeline.
