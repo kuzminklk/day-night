@@ -1,0 +1,74 @@
+/*
+ * Decorative typographic panel for collections without photography.
+ * Fills its column like the photo frame (4:5) so the catalogue rows keep their
+ * rhythm; the hairline background is drawn in token colours only.
+ */
+
+.panel {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: var(--space-6);
+	aspect-ratio: 4 / 5;
+	padding: var(--space-6);
+	overflow: hidden;
+	border: var(--rule);
+	border-radius: var(--radius-sm);
+	background-color: var(--surface-alt);
+	/* A 3 × 3 measuring grid, like the technical drawings of the reference. */
+	background-image:
+		linear-gradient(to right, var(--border) var(--border-width), transparent var(--border-width)),
+		linear-gradient(to bottom, var(--border) var(--border-width), transparent var(--border-width));
+	background-size:
+		33.333% 100%,
+		100% 33.333%;
+}
+
+.panelHero {
+	padding: var(--space-7);
+}
+
+.top {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: var(--space-4);
+}
+
+.index {
+	color: var(--ink-faint);
+}
+
+.wordmark {
+	max-inline-size: var(--space-10);
+	color: var(--ink-faint);
+	letter-spacing: var(--tracking-wide);
+	text-align: end;
+}
+
+.words {
+	display: flex;
+	flex-direction: column;
+}
+
+.word {
+	padding-block: var(--space-2);
+	border-block-start: var(--rule);
+	font-size: var(--fs-label);
+	font-weight: var(--fw-medium);
+	line-height: var(--lh-label);
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--ink-muted);
+}
+
+.word:last-child {
+	border-block-end: var(--rule);
+}
+
+@media (min-width: 48rem) {
+	.panelHero {
+		padding: var(--space-8);
+	}
+}

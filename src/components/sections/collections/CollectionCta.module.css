@@ -1,0 +1,49 @@
+/*
+ * Conversion band: an alternate-surface section with the measurement promise
+ * and a single, unmissable phone action.
+ */
+
+.section {
+	border-block-start: var(--rule);
+	background: var(--surface-alt);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+	align-items: end;
+}
+
+.title {
+	margin-block: var(--space-5);
+	text-wrap: balance;
+}
+
+.text {
+	max-inline-size: var(--measure);
+	color: var(--ink-muted);
+}
+
+.actions {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-4);
+}
+
+.phone {
+	font-weight: var(--fw-regular);
+	white-space: nowrap;
+}
+
+.note {
+	color: var(--ink-muted);
+}
+
+@media (min-width: 64rem) {
+	.grid {
+		grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+		column-gap: var(--space-9);
+	}
+}

@@ -1,0 +1,64 @@
+/*
+ * Related work strip: up to three real installations from the gallery, shown as
+ * labelled portraits. The section is only mounted when items exist.
+ */
+
+.section {
+	border-block-start: var(--rule);
+}
+
+.head {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--space-5);
+	margin-block-end: var(--space-7);
+}
+
+/* Micro-label link with a 44 px tall hit area. */
+.link {
+	display: inline-flex;
+	align-items: center;
+	flex: none;
+	min-block-size: 2.75rem;
+	font-family: var(--font-body);
+	font-size: var(--fs-label);
+	font-weight: var(--fw-medium);
+	line-height: var(--lh-label);
+	letter-spacing: var(--tracking-label);
+	text-transform: uppercase;
+	color: var(--ink-muted);
+}
+
+.link:hover .linkLabel,
+.link:focus-visible .linkLabel {
+	background-size: 100% var(--border-width);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--grid-gap);
+}
+
+.item {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+}
+
+.caption {
+	color: var(--ink-muted);
+}
+
+@media (min-width: 40rem) {
+	.grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 64rem) {
+	.grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}

@@ -166,9 +166,9 @@ export const collections: Collection[] = [
 		picture: {
 			image: images.collections.rollerBlinds,
 			alt: {
-				ru: 'Рулонная штора на окне в светлой комнате',
-				be: 'Рулонная штора на акне ў светлай пакоі',
-				en: 'Roller blind on a window in a light room',
+				ru: 'Рулонная штора день-ночь на высоком окне',
+				be: 'Рулонная штора дзень-ноч на высокім акне',
+				en: 'Day-night roller blind on a tall window',
 			},
 		},
 		products: {
