@@ -25,6 +25,11 @@ crawlers and no-JavaScript visitors. QA reproduced it on `/ru/nope`,
    is also an unmatched route. Only the four generated collections exist, so no
    dynamic 404 path can reach broken route-level rendering.
 4. Remove `[locale]/not-found.tsx`. There is exactly one 404 document for the site.
+5. Set `dynamicParams = false` on the locale layout as well: dotted single-segment
+   root paths (e.g. `/favicon.ico`, `/contact.html`) skip the locale middleware
+   because of its `.*\..*` matcher, and without the guard they bound the first
+   segment as a bogus locale and crashed the home page. A real
+   `src/app/favicon.ico` serves the browser icon at the conventional path.
 5. Keep every generated route statically prerendered; no request headers are read
    in the root layout, so the 404 fix does not make pages dynamic.
 
