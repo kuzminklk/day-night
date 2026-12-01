@@ -1,0 +1,97 @@
+/*
+ * Staggered 12-column mosaic. Offsets live on the items so the visual rhythm
+ * stays uneven and editorial; small screens collapse to a single column.
+ *
+ * The vertical offsets are a deliberately unique composition, so they are
+ * expressed as local tokens built from the global spacing scale.
+ */
+.gallery {
+	--mosaic-row-gap: clamp(2rem, 5vw, 4rem);
+	--mosaic-head-gap: calc(var(--section-y) * 0.66);
+	--mosaic-offset-xs: clamp(1rem, 3vw, 3rem);
+	--mosaic-offset-sm: clamp(2rem, 5vw, 5rem);
+	--mosaic-offset-md: clamp(3rem, 7vw, 7rem);
+	--mosaic-offset-lg: var(--section-y);
+	background: var(--bg);
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	column-gap: var(--grid-gap);
+	row-gap: var(--mosaic-row-gap);
+	align-items: start;
+	margin: var(--mosaic-head-gap) 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.item1 {
+	grid-column: 1 / span 5;
+}
+
+.item2 {
+	grid-column: 7 / span 3;
+	margin-block-start: var(--mosaic-offset-sm);
+}
+
+.item3 {
+	grid-column: 10 / span 3;
+	margin-block-start: var(--mosaic-offset-lg);
+}
+
+.item4 {
+	grid-column: 2 / span 4;
+	margin-block-start: var(--mosaic-offset-xs);
+}
+
+.item5 {
+	grid-column: 7 / span 4;
+	margin-block-start: var(--mosaic-offset-md);
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	color: inherit;
+	text-decoration: none;
+}
+
+.meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-2) var(--space-4);
+	margin-block-start: var(--space-3);
+	padding-block-start: var(--space-2);
+	border-block-start: var(--rule);
+}
+
+.caption {
+	font-size: var(--fs-small);
+	line-height: var(--lh-body);
+	color: var(--ink);
+}
+
+.card:hover .caption {
+	text-decoration: underline;
+	text-underline-offset: 0.18em;
+	text-decoration-thickness: 1px;
+}
+
+@media (max-width: 48rem) {
+	.grid {
+		grid-template-columns: minmax(0, 1fr);
+		row-gap: var(--space-9);
+	}
+
+	.item1,
+	.item2,
+	.item3,
+	.item4,
+	.item5 {
+		grid-column: 1 / -1;
+		margin-block-start: 0;
+	}
+}

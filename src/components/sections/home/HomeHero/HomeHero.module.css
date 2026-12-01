@@ -1,0 +1,221 @@
+/*
+ * Split editorial hero. The display type breathes on the paper side; the
+ * photograph bleeds to the top, right and bottom of the first viewport and
+ * swaps with the theme (no transition — the blinds wipe hides the swap).
+ */
+.hero {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+	min-block-size: calc(100svh - var(--header-h));
+	background: var(--bg);
+	overflow: clip;
+}
+
+.content {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: var(--space-5);
+	padding: var(--space-6) var(--space-7) var(--space-6) var(--gutter);
+}
+
+.title {
+	margin: 0;
+	animation: hero-rise var(--dur-reveal) var(--ease-out) 120ms both;
+}
+
+.titleLine {
+	display: block;
+}
+
+/* The one two-tone display heading of the page: ink day, muted italic night. */
+.titleLineItalic {
+	padding-inline-start: clamp(1.5rem, 6vw, 5rem);
+	font-style: italic;
+	color: var(--ink-muted);
+}
+
+.bottom {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+	max-inline-size: 36rem;
+	animation: hero-rise var(--dur-reveal) var(--ease-out) 240ms both;
+}
+
+.lead {
+	margin: 0;
+	max-inline-size: 38ch;
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--space-5);
+}
+
+.meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-2) var(--space-5);
+	margin: 0;
+	padding: 0;
+	padding-block-start: var(--space-4);
+	border-block-start: var(--rule);
+	list-style: none;
+}
+
+.meta li {
+	color: var(--ink-muted);
+}
+
+.meta a {
+	transition: color var(--dur-fast) var(--ease-out);
+}
+
+.meta a:hover {
+	color: var(--ink);
+}
+
+/* --- media panel --------------------------------------------------------- */
+
+.media {
+	position: relative;
+	overflow: clip;
+	background: var(--surface-alt);
+}
+
+.image {
+	object-fit: cover;
+}
+
+.imageDay {
+	object-position: 50% 42%;
+	opacity: 1;
+}
+
+.imageNight {
+	object-position: 50% 58%;
+	opacity: 0;
+}
+
+:global([data-theme='dark']) .imageDay {
+	opacity: 0;
+}
+
+:global([data-theme='dark']) .imageNight {
+	opacity: 1;
+}
+
+.mediaFooter {
+	position: absolute;
+	z-index: 1;
+	inset-inline: 0;
+	inset-block-end: 0;
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--space-4);
+	padding: var(--space-6) var(--gutter);
+}
+
+.captionDay {
+	display: inline;
+}
+
+.captionNight {
+	display: none;
+}
+
+:global([data-theme='dark']) .captionDay {
+	display: none;
+}
+
+:global([data-theme='dark']) .captionNight {
+	display: inline;
+}
+
+.scroll {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--space-3);
+	color: var(--media-ink);
+}
+
+.scrollLine {
+	inline-size: 1px;
+	block-size: clamp(2rem, 5vh, 3.5rem);
+	background: currentColor;
+	opacity: 0.7;
+	transform-origin: top center;
+	animation: hero-line var(--dur-wipe) var(--ease-out) 700ms both;
+}
+
+@keyframes hero-rise {
+	from {
+		opacity: 0;
+		transform: translate3d(0, 1.5rem, 0);
+	}
+
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@keyframes hero-line {
+	from {
+		transform: scaleY(0);
+	}
+
+	to {
+		transform: scaleY(1);
+	}
+}
+
+@media (max-width: 60rem) {
+	.hero {
+		display: flex;
+		flex-direction: column;
+		min-block-size: auto;
+	}
+
+	.content {
+		gap: var(--space-5);
+		padding-inline: var(--gutter);
+	}
+
+	.media {
+		aspect-ratio: 4 / 5;
+	}
+
+	.scroll {
+		display: none;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.title,
+	.bottom,
+	.scrollLine {
+		animation: none;
+	}
+}
+
+/* --- tap targets --------------------------------------------------------- */
+
+/* The design system exposes --tap-target (44 px); the ghost button zeroes its
+   min height, so the home CTAs restore it here. */
+.actions > :global(.btn--ghost) {
+	min-block-size: var(--tap-target);
+	padding-block: var(--space-2);
+}
+
+.meta a {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: var(--tap-target);
+}

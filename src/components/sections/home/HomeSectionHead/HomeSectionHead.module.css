@@ -1,0 +1,67 @@
+/*
+ * Layout only: typography comes from the .kicker / .section-title / .statement /
+ * .lead utilities in src/styles/base.css. The lead sits in the right-hand
+ * columns so the section opens with a deliberate asymmetry.
+ */
+.head {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	column-gap: var(--gutter);
+	row-gap: clamp(1.5rem, 3vw, 2.5rem);
+	padding-block-start: var(--space-4);
+	border-block-start: var(--rule);
+}
+
+.kicker {
+	grid-column: 1 / span 5;
+	margin: 0;
+}
+
+.action {
+	grid-column: 9 / span 4;
+	justify-self: end;
+	align-self: start;
+}
+
+.title {
+	grid-column: 1 / span 9;
+}
+
+.titleItalic {
+	display: block;
+	font-style: italic;
+	color: var(--ink-muted);
+}
+
+.lead {
+	grid-column: 9 / span 4;
+	align-self: end;
+}
+
+@media (max-width: 60rem) {
+	.head {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.kicker,
+	.action,
+	.title,
+	.lead {
+		grid-column: 1 / -1;
+	}
+
+	.action {
+		justify-self: start;
+	}
+
+	.lead {
+		max-inline-size: 46ch;
+	}
+}
+
+/* Small text actions must still offer a 44 px touch target on the home page. */
+.action :global(a) {
+	display: inline-flex;
+	align-items: center;
+	min-block-size: var(--tap-target);
+}

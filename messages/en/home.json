@@ -1,0 +1,148 @@
+{
+	"home": {
+		"hero": {
+			"kicker": "Curtains, curtain rods and blinds",
+			"titleLine1": "Day",
+			"titleLine2": "night",
+			"lead": "Curtains, curtain rods and blinds for your home. We bring samples to a free measurement, make everything to your size and install it.",
+			"collectionsCta": "View collections",
+			"scroll": "Scroll",
+			"scrollAria": "Scroll to the section about the salon",
+			"imageAlt": "Bamboo blinds in an interior by the Day Night salon",
+			"imageDay": "Day · soft light",
+			"imageNight": "Night · deep shade"
+		},
+		"marqueeAria": "Salon products",
+		"marquee": [
+			"Bamboo blinds",
+			"Day-night roller blinds",
+			"Pleated blinds for skylights",
+			"Window curtain rods",
+			"Grand motorised rods",
+			"Home textiles",
+			"Screen and blackout fabrics",
+			"Free measurement with samples"
+		],
+		"manifesto": {
+			"kicker": "01 — Salon",
+			"title": "A window is light.",
+			"titleItalic": "We decide how it arrives.",
+			"lead": "Day Night is a curtains, curtain rods and blinds salon in Volkovysk, at 4 Lenina St.",
+			"text": "We bring samples to a free measurement, make every piece to your size and install it — from 50 mm bamboo slats to the Grand motorised curtain rod.",
+			"principles": {
+				"measure": {
+					"label": "Measurement",
+					"value": "Free, with samples"
+				},
+				"size": {
+					"label": "Size",
+					"value": "Made to measure"
+				},
+				"install": {
+					"label": "Installation",
+					"value": "Turnkey"
+				}
+			},
+			"link": "About the salon"
+		},
+		"collections": {
+			"kicker": "02 — Catalogue",
+			"title": "Collections",
+			"lead": "Four directions that shape the light in a home.",
+			"indexLabel": "Collection"
+		},
+		"concept": {
+			"kicker": "03 — Day and night",
+			"title": "One salon, two states of light",
+			"lead": "By day you want to keep the light and the view; by night you want the room closed. We have a system for each state.",
+			"day": {
+				"label": "Day",
+				"title": "Soft light",
+				"alt": "Light wooden blinds by a window with dried flowers and books",
+				"text": "Day-night roller blinds and Screen fabric let daylight in while closing the room to views from the street."
+			},
+			"night": {
+				"label": "Night",
+				"title": "Deep shade",
+				"alt": "Closed wooden blinds on glazed doors",
+				"text": "Blackout and pleated blinds with side guides close the window completely, while wooden and bamboo blinds give deep shade — for sleep and quiet."
+			},
+			"note": "The website lives in two states as well: the day theme is light, the night theme is dark."
+		},
+		"process": {
+			"kicker": "04 — How we work",
+			"title": "From measurement to installation",
+			"lead": "Four steps that put your windows to work.",
+			"steps": {
+				"measure": {
+					"title": "Measurement",
+					"text": "We come for free with fabric and curtain rod samples across Volkovysk and the district."
+				},
+				"choose": {
+					"title": "Choice",
+					"text": "We match the material, colour and mounting to your interior and the task."
+				},
+				"produce": {
+					"title": "Making",
+					"text": "We make every piece to your size, including unusual openings."
+				},
+				"install": {
+					"title": "Installation",
+					"text": "We fit and set up mechanisms, guides and drives."
+				}
+			},
+			"note": "Exact timing depends on the material and system — we confirm it after the measurement.",
+			"imageAlt": "Wooden blinds partly open on a glass door"
+		},
+		"gallery": {
+			"kicker": "05 — Works",
+			"title": "Our work",
+			"lead": "Real windows in Volkovysk and the district: bamboo, wood, pleated and roller blinds.",
+			"items": {
+				"living": {
+					"title": "Living room",
+					"caption": "Bamboo blinds on two windows",
+					"alt": "Living room with bamboo blinds on the windows and a sofa"
+				},
+				"skylight": {
+					"title": "Attic",
+					"caption": "Pleated blind on a skylight",
+					"alt": "Skylight with a pleated blind and a view of the sky"
+				},
+				"dining": {
+					"title": "Dining room",
+					"caption": "Bamboo blinds in warm light",
+					"alt": "Dining room with bamboo blinds and pendant lights"
+				},
+				"hallway": {
+					"title": "Hallway",
+					"caption": "Tall bamboo blinds",
+					"alt": "Tall bamboo blinds along a hallway wall"
+				},
+				"detail": {
+					"title": "Detail",
+					"caption": "Wooden blinds, partly open",
+					"alt": "Wooden blinds partly open with greenery outside the window"
+				}
+			}
+		},
+		"instagram": {
+			"kicker": "06 — Instagram",
+			"title": "The salon, day by day",
+			"lead": "New work, fabric samples and answers to questions — on our Instagram.",
+			"handleAria": "Open the Day Night salon Instagram in a new tab",
+			"postAria": "Open the post on Instagram",
+			"dateLabel": "Published"
+		},
+		"showroom": {
+			"kicker": "07 — Visit",
+			"title": "See the materials in person",
+			"lead": "Come to the salon at 4 Lenina St: we will show fabric, slat and curtain rod samples and help you choose.",
+			"addressLabel": "Address",
+			"phoneLabel": "Phone",
+			"mapCta": "Open in maps",
+			"instagramLabel": "Instagram",
+			"imageAlt": "Salon work: bamboo blinds in an interior"
+		}
+	}
+}
