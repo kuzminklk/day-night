@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Reveal from '@/components/ui/Reveal';
 import {salon} from '@/content/salon';
 import styles from './ContactsDetails.module.css';
 
@@ -38,7 +39,7 @@ export default function ContactsDetails({
 		<section className={`section ${styles.details}`}>
 			<div className="container">
 				<div className={styles.layout}>
-					<figure className={styles.media}>
+					<Reveal as="figure" className={styles.media} delay={0}>
 						<div className={`image-frame image-frame--portrait ${styles.frame}`}>
 							<Image
 								src={photo.src}
@@ -50,9 +51,9 @@ export default function ContactsDetails({
 							/>
 						</div>
 						<figcaption className={`label ${styles.caption}`}>{photoCaption}</figcaption>
-					</figure>
+					</Reveal>
 
-					<div className={styles.info}>
+					<Reveal className={styles.info} delay={100}>
 						<p className="kicker">{kicker}</p>
 						<dl className={styles.list}>
 							<div className={styles.row}>
@@ -121,7 +122,7 @@ export default function ContactsDetails({
 						</div>
 
 						<p className={styles.visitNote}>{visitNote}</p>
-					</div>
+					</Reveal>
 				</div>
 			</div>
 		</section>

@@ -1,7 +1,6 @@
 import type {Metadata} from 'next';
 import {hasLocale} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
-import {notFound} from 'next/navigation';
 import {getGallery, pick} from '@/content';
 import {images} from '@/content/images';
 import {routing, type Locale} from '@/i18n/routing';
@@ -32,7 +31,6 @@ export async function generateMetadata({params}: AboutPageProps): Promise<Metada
 
 export default async function AboutPage({params}: AboutPageProps) {
 	const {locale: requested} = await params;
-	if (!hasLocale(routing.locales, requested)) notFound();
 	const locale = requested as Locale;
 	setRequestLocale(locale);
 
@@ -97,9 +95,9 @@ export default async function AboutPage({params}: AboutPageProps) {
 				title={t('showroom.title')}
 				text={t('showroom.text')}
 				photo={{
-					src: images.home.showroom.src,
-					width: images.home.showroom.width,
-					height: images.home.showroom.height,
+					src: images.home.aboutInterior.src,
+					width: images.home.aboutInterior.width,
+					height: images.home.aboutInterior.height,
 					alt: t('showroom.photoAlt'),
 				}}
 				photoCaption={t('showroom.photoCaption')}

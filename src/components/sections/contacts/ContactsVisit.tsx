@@ -1,3 +1,4 @@
+import Reveal from '@/components/ui/Reveal';
 import {salon} from '@/content/salon';
 import styles from './ContactsVisit.module.css';
 
@@ -13,7 +14,7 @@ export default function ContactsVisit({kicker, title, text, callLabel}: Contacts
 	return (
 		<section className={`section section--tight ${styles.visit}`}>
 			<div className="container">
-				<div className={styles.band}>
+				<Reveal className={styles.band} delay={0}>
 					<div className={styles.content}>
 						<p className="kicker">{kicker}</p>
 						<h2 className={styles.title}>{title}</h2>
@@ -25,7 +26,7 @@ export default function ContactsVisit({kicker, title, text, callLabel}: Contacts
 							<span className={styles.phone}>{salon.phone}</span>
 						</a>
 					</div>
-				</div>
+				</Reveal>
 			</div>
 		</section>
 	);
