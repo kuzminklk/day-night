@@ -1,0 +1,45 @@
+/* "How to find us" band. */
+
+.band {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) auto;
+	align-items: end;
+	gap: var(--space-6) var(--space-9);
+	padding: var(--space-8);
+	background: var(--surface-alt);
+	border: var(--rule);
+	border-radius: var(--radius-md);
+}
+
+.content {
+	display: grid;
+	gap: var(--space-4);
+	justify-items: start;
+}
+
+.title {
+	max-inline-size: 20ch;
+}
+
+.text {
+	max-inline-size: var(--measure);
+	color: var(--ink-muted);
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-3);
+}
+
+.phone {
+	font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 64rem) {
+	.band {
+		grid-template-columns: minmax(0, 1fr);
+		align-items: start;
+		padding: var(--space-6);
+	}
+}

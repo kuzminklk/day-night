@@ -1,0 +1,51 @@
+/* Page opener for the gallery. */
+
+.hero {
+	padding-block: calc(var(--section-y) * 0.8) calc(var(--section-y) * 0.45);
+}
+
+.top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-3) var(--space-6);
+	margin-block-end: var(--space-6);
+}
+
+.count {
+	font-variant-numeric: tabular-nums;
+}
+
+.title {
+	margin-block-end: var(--space-6);
+}
+
+.rule {
+	margin-block-end: var(--space-6);
+}
+
+.foot {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+	gap: var(--space-5) var(--space-9);
+	align-items: start;
+}
+
+.note {
+	max-inline-size: 38ch;
+	margin-inline-start: auto;
+	color: var(--ink-faint);
+	font-size: var(--fs-small);
+	line-height: var(--lh-body);
+}
+
+@media (max-width: 48rem) {
+	.foot {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.note {
+		margin-inline-start: 0;
+	}
+}

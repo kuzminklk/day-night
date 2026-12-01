@@ -1,0 +1,17 @@
+/* Page opener for the contacts page. */
+
+.hero {
+	padding-block: calc(var(--section-y) * 0.8) calc(var(--section-y) * 0.55);
+}
+
+.kicker {
+	margin-block-end: var(--space-6);
+}
+
+.title {
+	margin-block-end: var(--space-6);
+}
+
+.rule {
+	margin-block-end: var(--space-6);
+}

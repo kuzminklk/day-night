@@ -16,7 +16,7 @@ export const images = {
 	},
 	collections: {
 		blinds: {src: '/images/collections/blinds.jpg', width: 1168, height: 1465},
-		rollerBlinds: {src: '/images/collections/roller-blinds.jpg', width: 1169, height: 1467},
+		rollerBlinds: {src: '/images/collections/roller-blinds.jpg', width: 1240, height: 1653},
 		plisse: {src: '/images/collections/plisse.jpg', width: 1390, height: 1853},
 	},
 	gallery: {
@@ -42,7 +42,8 @@ export const images = {
 		woodBright: {src: '/images/gallery/wood-bright.jpg', width: 1080, height: 1440},
 		bambooHardware: {src: '/images/gallery/bamboo-hardware.jpg', width: 1008, height: 1264},
 		woodHalfOpen: {src: '/images/gallery/wood-half-open.jpg', width: 1080, height: 1440},
-		rollerOffice: {src: '/images/gallery/roller-office.jpg', width: 739, height: 985},
+		rollerDayNight: {src: '/images/gallery/roller-day-night.jpg', width: 1400, height: 1867},
+		rollerCassette: {src: '/images/gallery/roller-cassette.jpg', width: 1400, height: 1867},
 	},
 	instagram: {
 		screen: {src: '/images/instagram/post-screen.jpg', width: 960, height: 1280},

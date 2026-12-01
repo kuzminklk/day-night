@@ -1,0 +1,27 @@
+{
+	"contacts": {
+		"hero": {
+			"kicker": "Salon in Volkovysk",
+			"title": "Contacts",
+			"lead": "Call us to arrange a visit, or drop by the salon — we will show you samples and discuss your interior.",
+			"photoCaption": "Salon work: bamboo blinds",
+			"photoAlt": "Interior with bamboo blinds installed by the Day Night salon"
+		},
+		"details": {
+			"kicker": "Get in touch",
+			"addressLabel": "Address",
+			"phoneLabel": "Phone",
+			"instagramLabel": "Instagram",
+			"unpLabel": "UNP",
+			"mapCta": "Open in Google Maps",
+			"instagramCta": "View on Instagram",
+			"external": "Opens in a new tab"
+		},
+		"visit": {
+			"kicker": "How to find us",
+			"title": "4 Lenina St, Volkovysk",
+			"text": "The Day Night salon is at 4 Lenina St in Volkovysk. Plan your route in the maps app or give us a call and we will explain how to get there.",
+			"call": "Call"
+		}
+	}
+}
