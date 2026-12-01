@@ -13,10 +13,12 @@
 | Domain | https://day-night-nu.vercel.app |
 
 The project was created through the Composio **Vercel** MCP toolkit
-(`VERCEL_CREATE_PROJECT2`) and linked to the GitHub repository, so a push to
-`main` can produce a production deployment. Deployments can also be triggered
-explicitly with `VERCEL_CREATE_NEW_DEPLOYMENT` using the GitHub source
-(`repoId` 1479929676, `ref` `main`).
+(`VERCEL_CREATE_PROJECT2`) and linked to the GitHub repository. Deployments are
+triggered explicitly with `VERCEL_CREATE_NEW_DEPLOYMENT` using the GitHub source
+(`repoId` 1479929676, `ref` `main`): the project was created through the API,
+which leaves the automatic "deploy on push" Git integration disabled. To make a
+push to `main` deploy automatically, enable Git deployments for the project in
+the Vercel dashboard (Project → Settings → Git).
 
 ## Deployment history
 
