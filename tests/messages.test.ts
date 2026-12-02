@@ -30,7 +30,7 @@ const PLACEHOLDER_PATTERN = /\b(?:TODO|FIXME|XXX|lorem ipsum|placeholder|заг�
 const CYRILLIC = /[А-Яа-яЁёІіЎў]/;
 
 /** Brand proper nouns that legitimately stay identical across locales. */
-const PROPER_NOUN_ALLOWLIST = [/^День Ночь$/, /^© День Ночь$/, /^Салон «День Ночь»$/, /^Instagram$/, /^Developed by /];
+const PROPER_NOUN_ALLOWLIST = [/^День Ночь$/, /^© День Ночь$/, /^Салон «День Ночь»$/, /^Instagram$/];
 
 type Catalogue = Record<string, unknown>;
 

@@ -8,7 +8,7 @@ import styles from './SiteFooter.module.css';
 
 /**
  * Site footer: oversized wordmark, short salon description, call to action,
- * navigation and contact columns, then legal and credit lines.
+ * navigation and contact columns, then the legal and copyright lines.
  *
  * Server component; every visible string comes from the `footer`, `nav` and
  * `common` message namespaces, and the facts come from src/content/salon.ts.
@@ -106,7 +106,6 @@ export default async function SiteFooter() {
 				<div className={styles.bottom}>
 					<p>{tFooter('copyright')}</p>
 					<p>{tFooter('legal')}</p>
-					<p className={styles.credit}>{tCommon('developedBy')}</p>
 				</div>
 			</div>
 		</footer>

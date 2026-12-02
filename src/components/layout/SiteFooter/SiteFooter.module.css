@@ -1,6 +1,6 @@
 /*
  * Footer: the wordmark becomes the hero of the closing section, followed by a
- * hairline grid of navigation and contacts and the small legal / credit print.
+ * hairline grid of navigation and contacts and the small legal / copyright print.
  */
 
 .footer {
@@ -163,10 +163,6 @@
 	color: var(--ink-faint);
 }
 
-.credit {
-	text-transform: none;
-	letter-spacing: 0.02em;
-}
 
 @media (min-width: 48rem) {
 	.grid {
