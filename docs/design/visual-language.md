@@ -291,7 +291,9 @@ Page and section authors build with these; class names are stable.
 - Footer: oversized wordmark, salon description, phone CTA, navigation and
   contacts, then the legal line (УНП 590112702) and the copyright line in small
   print. Below them, a second hairline carries the project small print: created
-  as part of «Digital Belarus», the author and the source code repository —
+  as part of «Digital Belarus» (localised as «Цифровая Беларусь» /
+  «Цыфровая Беларусь» / "Digital Belarus"), the author and the source code
+  repository —
   small, quiet typography with underlined links that pick up the accent on
   hover. Agent/model attribution is repository metadata, never site content.
 
