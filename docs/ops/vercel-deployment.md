@@ -27,6 +27,7 @@ the Vercel dashboard (Project → Settings → Git).
 | 2026-12-02 | `dpl_91hSSTBsXcopzke9TfaHcjrYHGa3` | production READY, aliased to https://day-night-nu.vercel.app |
 | 2026-12-02 | `dpl_9ph2aPtGciLso5F9nEYiwBzLMnJy` | production READY — fixes PD-01: dotted root paths no longer 500, real `/favicon.ico` |
 | 2026-12-02 | `dpl_BvzmUpnVYdtkonJeYNPUneRBebHK` | production READY — rewritten history release: agent/model attribution moved out of the site footer, commits carry `Agent:`/`Model:` trailers |
+| 2026-12-02 | `dpl_4g42jsMHL32m9zw7qWvLKeEJa9Nt` | production READY — footer project credit line: «Digital Belarus» membership, author and source code |
 
 The first attempt (`dpl_EAzun2iGDGRSBdHRjBWRauLrbzGN`) failed on the Vercel
 build step because pnpm 11 reports install scripts it does not run as a failed
