@@ -289,8 +289,8 @@ Page and section authors build with these; class names are stable.
 - The **theme switch lives only in the header** — never duplicate it in page
   content.
 - Footer: oversized wordmark, salon description, phone CTA, navigation and
-  contacts, then the legal line (УНП 590112702) and the English credit line
-  "Developed by DeepSeek V4.1 Flash Max with DeepSeek Harness" in small print.
+  contacts, then the legal line (УНП 590112702) and the copyright line in small
+  print. Agent/model attribution is repository metadata, never site content.
 
 ### 8.5 Section patterns
 

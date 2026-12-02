@@ -42,11 +42,20 @@ Version Control: Git, GitHub
 - [docs/ops](docs/ops) — deployment runbook
 - [docs/qa](docs/qa) — verification reports
 
+### Agent and model
+
+- Agent: DeepSeek Harness
+- Model: DeepSeek V4.1 Flash Max
+
+The website was produced with this agent/model pair. Every commit in this
+repository records the same information as `Agent:` and `Model:` git trailers;
+the attribution is deliberately kept out of the website content, message
+catalogues and application code, and lives only in the repository metadata and
+this documentation.
+
 ## State
 
 ### Path
-
-Developed using DeepSeek Harness with the 4.1 Flash Max model.
 
 1. Collected the salon's public Instagram profile and its 144 newest posts; curated
    and resized 42 photographic derivatives from eleven posts

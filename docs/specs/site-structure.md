@@ -43,8 +43,8 @@ document with one home link per locale (ADR 0008).
   the tablet breakpoint. The header never duplicates the theme switcher in page
   content.
 - Footer: wordmark, short salon description, navigation, collection links,
-  contacts, legal line (UNP 590112702), a languages block and the small-print
-  engineering credit line.
+  contacts, legal line (UNP 590112702), a languages block and the small copyright
+  print. No agent/model attribution appears in the site content.
 
 ## Acceptance criteria
 

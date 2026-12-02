@@ -153,9 +153,11 @@ without a privacy review and an ADR.
 salon and may not be reused. Keep the MIT copyright line when copying code.
 
 **Git.** Small, descriptive English commits, one feature per commit, with the
-trailer line `Developed by DeepSeek V4.1 Flash Max with DeepSeek Harness`.
+trailers `Agent: DeepSeek Harness` and `Model: DeepSeek V4.1 Flash Max`.
 Do not commit `.next*`, `node_modules`, `.pnpm-store`, `.env*`, local screenshots
-or generated test output. The repository is a submodule of
+or generated test output. Agent/model attribution belongs to the commit metadata,
+README and documentation only — never put it into the website content, message
+catalogues or application code. The repository is a submodule of
 `kuzminklk/artificial-intelligence` at `web/day-night`.
 
 ## Documentation map
