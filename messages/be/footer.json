@@ -7,6 +7,10 @@
 		"legal": "УНП 590112702",
 		"navLabel": "Навігацыя",
 		"contactsLabel": "Кантакты",
-		"copyright": "© Дзень Ноч"
+		"copyright": "© Дзень Ноч",
+		"creditProjectPrefix": "Праект створаны ў межах",
+		"creditProject": "«Digital Belarus»",
+		"creditAuthor": "Аўтар — Данііл Кузьмін",
+		"creditSource": "Зыходны код на GitHub"
 	}
 }

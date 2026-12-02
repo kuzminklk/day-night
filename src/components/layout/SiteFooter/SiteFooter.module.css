@@ -180,3 +180,52 @@
 		margin-block-end: var(--space-9);
 	}
 }
+
+/* Project small print: «Digital Belarus» membership, author and source code. */
+.credit {
+	margin-block-start: var(--space-5);
+	padding-block-start: var(--space-4);
+	border-block-start: var(--rule);
+	font-size: var(--fs-label);
+	font-weight: var(--fw-regular);
+	line-height: 1.9;
+	letter-spacing: 0.04em;
+	color: var(--ink-faint);
+}
+
+.credit a {
+	color: var(--ink-muted);
+	text-decoration: none;
+	background-image: linear-gradient(currentColor, currentColor);
+	background-repeat: no-repeat;
+	background-position: 0 100%;
+	background-size: 100% 1px;
+	transition:
+		color var(--dur-fast) var(--ease-out),
+		background-size var(--dur-fast) var(--ease-out);
+}
+
+.credit a:hover,
+.credit a:focus-visible {
+	color: var(--accent-strong);
+	background-size: 100% 2px;
+}
+
+.creditSep {
+	margin-inline: 0.55em;
+	color: var(--ink-faint);
+}
+
+/* On narrow screens the middots dangle at line breaks; use gaps instead. */
+@media (max-width: 34rem) {
+	.credit {
+		display: flex;
+		flex-wrap: wrap;
+		column-gap: 0.6em;
+		row-gap: var(--space-1);
+	}
+
+	.creditSep {
+		display: none;
+	}
+}

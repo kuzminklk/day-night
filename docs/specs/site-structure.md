@@ -43,8 +43,12 @@ document with one home link per locale (ADR 0008).
   the tablet breakpoint. The header never duplicates the theme switcher in page
   content.
 - Footer: wordmark, short salon description, navigation, collection links,
-  contacts, legal line (UNP 590112702), a languages block and the small copyright
-  print. No agent/model attribution appears in the site content.
+  contacts, legal line (UNP 590112702), a languages block, the small copyright
+  print, and the project small print: the site is created as part of the
+  «Digital Belarus» project, credits the author and links the source code on
+  GitHub. The three credit links open in a new tab and carry a screen-reader
+  hint; they are localized. No agent/model attribution appears in the site
+  content.
 
 ## Acceptance criteria
 
