@@ -7,6 +7,10 @@
 		"legal": "UNP 590112702",
 		"navLabel": "Navigation",
 		"contactsLabel": "Contacts",
-		"copyright": "© Day Night"
+		"copyright": "© Day Night",
+		"creditProjectPrefix": "Created as part of",
+		"creditProject": "«Digital Belarus»",
+		"creditAuthor": "Author — Daniil Kuzmin",
+		"creditSource": "Source code on GitHub"
 	}
 }

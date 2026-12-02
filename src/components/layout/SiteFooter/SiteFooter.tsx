@@ -2,22 +2,26 @@ import {getLocale, getTranslations} from 'next-intl/server';
 import {Link} from '@/i18n/navigation';
 import {type Locale} from '@/i18n/routing';
 import {salon} from '@/content/salon';
+import {site} from '@/lib/site';
 import Logo from '@/components/ui/Logo';
 import {Instagram, Phone} from '@/components/ui/Icons';
 import styles from './SiteFooter.module.css';
 
 /**
  * Site footer: oversized wordmark, short salon description, call to action,
- * navigation and contact columns, then the legal and copyright lines.
+ * navigation and contact columns, the legal and copyright lines, and the
+ * project small print: the «Digital Belarus» project it belongs to, its author
+ * and the source code.
  *
  * Server component; every visible string comes from the `footer`, `nav` and
  * `common` message namespaces, and the facts come from src/content/salon.ts.
  */
 export default async function SiteFooter() {
-	const [tFooter, tNav, tCommon, locale] = await Promise.all([
+	const [tFooter, tNav, tCommon, tA11y, locale] = await Promise.all([
 		getTranslations('footer'),
 		getTranslations('nav'),
 		getTranslations('common'),
+		getTranslations('a11y'),
 		getLocale(),
 	]);
 
@@ -107,6 +111,28 @@ export default async function SiteFooter() {
 					<p>{tFooter('copyright')}</p>
 					<p>{tFooter('legal')}</p>
 				</div>
+
+				<p className={styles.credit}>
+					<span>{tFooter('creditProjectPrefix')} </span>
+					<a href={site.digitalBelarus} target="_blank" rel="noopener noreferrer">
+						{tFooter('creditProject')}
+						<span className="visually-hidden"> ({tA11y('externalLink')})</span>
+					</a>
+					<span className={styles.creditSep} aria-hidden="true">
+						·
+					</span>
+					<a href={site.authorUrl} target="_blank" rel="noopener noreferrer">
+						{tFooter('creditAuthor')}
+						<span className="visually-hidden"> ({tA11y('externalLink')})</span>
+					</a>
+					<span className={styles.creditSep} aria-hidden="true">
+						·
+					</span>
+					<a href={site.sourceCode} target="_blank" rel="noopener noreferrer">
+						{tFooter('creditSource')}
+						<span className="visually-hidden"> ({tA11y('externalLink')})</span>
+					</a>
+				</p>
 			</div>
 		</footer>
 	);
