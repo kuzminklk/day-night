@@ -39,13 +39,14 @@
 	justify-self: start;
 	color: var(--ink);
 	border-radius: var(--radius-sm);
-	--logo-mark: 1.75rem;
-	--logo-word-size: 0.9375rem;
+	--logo-emblem: 2rem;
+	--logo-word-size: 1rem;
 	--logo-gap: 0.55rem;
 }
 
-.brand:hover :global(.logo__word--accent) {
-	color: var(--accent-strong);
+.brand:hover :global(.logo),
+.brand:focus-visible :global(.logo) {
+	opacity: 0.8;
 }
 
 .nav {
@@ -88,7 +89,7 @@
 
 @media (max-width: 23.999rem) {
 	.brand {
-		--logo-mark: 1.5rem;
+		--logo-emblem: 1.7rem;
 		--logo-word-size: 0.875rem;
 	}
 }
@@ -103,8 +104,8 @@
 	}
 
 	.brand {
-		--logo-mark: 2rem;
-		--logo-word-size: 1.0625rem;
+		--logo-emblem: 2.25rem;
+		--logo-word-size: 1.125rem;
 		--logo-gap: 0.65rem;
 	}
 }

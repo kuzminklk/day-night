@@ -618,51 +618,122 @@ hr {
 	will-change: auto;
 }
 
-/* ── Brand logo (src/components/ui/Logo.tsx) ───────────────────────────── */
+/* ── Brand lockup (src/components/ui/Logo.tsx) ─────────────────────────── */
 
 /*
- * The logo is a typographic lockup: the blinds/sun-moon mark plus the brand
- * wordmark set in Playfair Display, the last word in italic. Sizes are driven by
- * custom properties so parents only need to set variables:
- *   --logo-mark, --logo-word-size, --logo-gap, --logo-secondary-size.
+ * The lockup is rebuilt after the salon's illuminated shop sign: a rising sun
+ * above the day word, the night word in blue (glowing in the dark theme) and a
+ * crescent with rays below. Colours are logo tokens from tokens.css, so the
+ * lockup changes with the theme; only colour/filter transition, never motion.
+ *
+ * Parents size it with custom properties:
+ *   compact — --logo-emblem, --logo-word-size, --logo-gap;
+ *   full    — --logo-lockup-width, --logo-word-size.
  */
 .logo {
 	display: inline-flex;
 	align-items: center;
 	gap: var(--logo-gap, var(--space-3));
 	color: inherit;
+	transition: opacity var(--dur-fast) var(--ease-out);
 }
 
-.logo__mark {
+.logo__emblem {
 	flex: none;
-	inline-size: var(--logo-mark, 2rem);
+	inline-size: var(--logo-emblem, 2rem);
 	block-size: auto;
 }
 
-.logo__text {
-	display: flex;
-	flex-direction: column;
-	gap: 0.2em;
-	min-inline-size: 0;
+.logo__sun {
+	color: var(--logo-sun);
+	transition: color 480ms var(--ease-out);
 }
 
-.logo__wordmark {
+.logo__moon {
+	color: var(--logo-moon);
+	filter: var(--logo-moon-filter);
+	transition:
+		color 480ms var(--ease-out),
+		filter 480ms var(--ease-out);
+}
+
+/* Compact lockup: eye emblem + one-line wordmark (site header, 404). */
+.logo--compact .logo__wordmark {
 	display: flex;
 	align-items: baseline;
 	gap: 0.34em;
-	font-family: var(--font-display);
-	font-size: var(--logo-word-size, 1.25rem);
+	font-family: var(--font-body);
+	font-size: var(--logo-word-size, 1rem);
 	font-weight: var(--fw-semibold);
 	line-height: 1;
-	letter-spacing: 0.05em;
+	letter-spacing: 0.14em;
 	text-transform: uppercase;
-	color: var(--ink);
 	white-space: nowrap;
 }
 
-.logo__word--accent {
-	font-style: italic;
+.logo--compact .logo__word--day,
+.logo--full .logo__word--day {
+	color: var(--ink);
+}
+
+.logo--compact .logo__word--night,
+.logo--full .logo__word--night {
+	color: var(--logo-moon);
+	text-shadow: var(--logo-night-shadow);
+	transition:
+		color 480ms var(--ease-out),
+		text-shadow 480ms var(--ease-out);
+}
+
+/* Full lockup: the illuminated order — sun, «салон», ДЕНЬ, НОЧЬ, crescent. */
+.logo--full {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0;
+	inline-size: var(--logo-lockup-width, 24rem);
+	max-inline-size: 100%;
+}
+
+.logo--full .logo__arc {
+	inline-size: 100%;
+	block-size: auto;
+	overflow: visible;
+}
+
+.logo--full .logo__stacked {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: clamp(0.35rem, 0.8vw, 0.7rem);
+	padding-block: clamp(0.5rem, 1.2vw, 1.1rem);
+}
+
+.logo--full .logo__eyebrow {
+	font-family: var(--font-body);
+	font-size: clamp(0.55rem, 0.75vw, 0.72rem);
 	font-weight: var(--fw-medium);
+	line-height: 1;
+	letter-spacing: 0.62em;
+	text-indent: 0.62em;
+	text-transform: uppercase;
+	color: var(--ink-muted);
+}
+
+.logo--full .logo__words {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.logo--full .logo__word {
+	font-family: var(--font-body);
+	font-size: var(--logo-word-size, clamp(2.6rem, 6vw, 4.6rem));
+	font-weight: var(--fw-medium);
+	line-height: 0.98;
+	letter-spacing: 0.1em;
+	text-indent: 0.1em;
+	text-transform: uppercase;
 }
 
 .logo__secondary {
@@ -673,6 +744,15 @@ hr {
 	letter-spacing: var(--tracking-wide);
 	text-transform: uppercase;
 	color: var(--ink-muted);
+}
+
+.logo--full .logo__secondary {
+	margin-block-start: var(--space-4);
+}
+
+/* Mark-only variant. */
+.logo--mark .logo__emblem {
+	inline-size: var(--logo-emblem, 2.5rem);
 }
 
 /* ── Helpers ────────────────────────────────────────────────────────────── */

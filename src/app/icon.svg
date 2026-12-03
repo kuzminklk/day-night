@@ -1,10 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-	<rect width="64" height="64" rx="12" fill="#0b0b0a" />
-	<g fill="none" stroke="#f2c200" stroke-width="2.4" stroke-linecap="round">
-		<path d="M18 20h28" />
-		<path d="M18 27h28" />
-		<path d="M18 34h28" />
-		<path d="M18 41h28" />
-		<path d="M18 48a14 14 0 0 1 28 0" />
+	<rect width="64" height="64" rx="14" fill="#0b0b0a" />
+	<g transform="translate(8 13) scale(0.4)" fill="none" stroke-linecap="round">
+		<g stroke="#f2c200" stroke-width="5">
+			<path d="M24 44A52 52 0 0 1 96 44" />
+			<path d="M22.5 44 13.3 34.9" />
+			<path d="M39.7 32.6 34.7 20.5" />
+			<path d="M60 28.5v-13" />
+			<path d="M80.3 32.6 85.3 20.5" />
+			<path d="M97.5 44 106.7 34.9" />
+		</g>
+		<g stroke="#7b6bff" stroke-width="5">
+			<path d="M24 58A52 52 0 0 0 96 58" />
+			<path d="M22.5 58 13.3 67.1" />
+			<path d="M39.7 69.4 34.7 81.5" />
+			<path d="M60 73.5v13" />
+			<path d="M80.3 69.4 85.3 81.5" />
+			<path d="M97.5 58 106.7 67.1" />
+		</g>
 	</g>
 </svg>

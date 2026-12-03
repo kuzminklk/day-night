@@ -24,8 +24,8 @@ a blinds-style switcher.
 - Playfair Display (display serif, normal + italic) and Manrope (UI and body)
   loaded through `next/font/google` at build time with Cyrillic subsets; no
   runtime font requests.
-- `next/image` over real salon photography in `public/images/` (Instagram
-  material); `sharp` is available for image preparation scripts.
+- `next/image` over real salon photography in `public/images/` (Instagram and
+  client-supplied material); `sharp` is available for image preparation scripts.
 - Vitest for pure logic and content contracts. No end-to-end framework.
 - Deployment: Vercel, static prerender per locale.
 
@@ -59,9 +59,9 @@ the source: `messages/ru/` for UI strings and the Russian seeds in
 `src/content/` for domain data. Every Russian key must have `be` and `en`
 counterparts; never ship a partially translated locale. The brand is localised in running copy:
 «День Ночь» in Russian, «Дзень Ноч» in Belarusian (the form used in the salon's
-own Belarusian posts) and "Day Night" in English. The outlined logotype stays the
-Russian «День Ночь» in the wordmark on every locale; legal and contact strings use
-the localised form.
+own Belarusian posts) and "Day Night" in English. The signage-style brand lockup stays the
+Russian «День Ночь» (ДЕНЬ / НОЧЬ with the sun and crescent) on every locale;
+legal and contact strings use the localised form.
 Belarusian is a first-class locale: posts and articles about the salon are
 occasionally published in Belarusian, so the tone must be natural, not a
 calque of Russian.
