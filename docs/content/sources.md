@@ -4,6 +4,13 @@ The website publishes only facts that can be traced to the salon's own public
 material. This page records where each fact came from, when it was captured and
 what still needs the client's confirmation.
 
+## Client-provided material
+
+On 2026-12-03 the client supplied two photographs of the salon's illuminated
+signage (exterior sign over the entrance and the interior wall sign). They are
+used as the home "visit" image and the contacts hero, and are credited in
+[image-credits.md](image-credits.md).
+
 ## Snapshot
 
 - Source: public Instagram profile [@day_night_volkovysk](https://www.instagram.com/day_night_volkovysk/)

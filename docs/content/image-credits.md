@@ -17,9 +17,7 @@ registry entry in `src/content/images.ts` and the row below, then rebuild.
 | `/images/home/concept-day.jpg` | https://www.instagram.com/p/DanVJdcCKsj/ |
 | `/images/home/concept-night.jpg` | https://www.instagram.com/p/Dda98fwCCVL/ |
 | `/images/home/process-detail.jpg` | https://www.instagram.com/p/Dda98fwCCVL/ |
-| `/images/home/showroom.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
 | `/images/home/about-interior.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
-| `/images/home/contacts-interior.jpg` | https://www.instagram.com/p/DdTZOudCAle/ |
 | `/images/collections/blinds.jpg` | https://www.instagram.com/p/DanVJdcCKsj/ |
 | `/images/collections/roller-blinds.jpg` | https://www.instagram.com/p/DMu4VgTI_bK/ |
 | `/images/collections/plisse.jpg` | https://www.instagram.com/p/DdVo-1FiIpq/ |
@@ -55,6 +53,16 @@ registry entry in `src/content/images.ts` and the row below, then rebuild.
 | `/images/gallery/roller-day-night.jpg` | https://www.instagram.com/p/DMu4VgTI_bK/ |
 | `/images/gallery/roller-cassette.jpg` | https://www.instagram.com/p/DKbe_s9Id40/ |
 | `/og/og.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
+
+## Client-provided photographs
+
+The salon supplied two photographs of its illuminated shop sign on 2026-12-03;
+they replaced the earlier Instagram derivatives with the same file names:
+
+| File | Photograph |
+| --- | --- |
+| `/images/home/showroom.jpg` | The yellow sun and blue «День Ночь» sign above the salon entrance |
+| `/images/home/contacts-interior.jpg` | The interior wall sign listing ролло-шторы, карнизы and постельное бельё |
 
 The Open Graph image `/og/og.jpg` is a 1200 × 630 crop of the living-room photograph`
 from the post above, generated from the same derivative pipeline.
