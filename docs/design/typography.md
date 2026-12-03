@@ -25,8 +25,7 @@ generated from the same families, so the brand stays consistent offline/print.
 ### Weight rules
 
 - Playfair Display: **500** for display and section titles (400 is too light at
-  poster scale, 600+ gets brittle on Cyrillic); **600** for the wordmark and
-  card titles; **italic 400/500** for the second half of a two-tone statement
+  poster scale, 600+ gets brittle on Cyrillic); **600** for card titles; **italic 400/500** for the second half of a two-tone statement
   and for accent words. Never bold-italic at display sizes.
 - Manrope: **300** for giant section indices only; **400** body; **500** labels,
   navigation and meta; **600** buttons, kickers and emphasised small print.
@@ -92,16 +91,15 @@ Line heights and tracking:
 ### 3.2 Which face where
 
 - **Playfair Display:** hero, page headings, section titles, statements, card
-  titles, pull quotes, footer wordmark, big phone number in the footer.
+  titles, pull quotes, big phone number in the footer.
 - **Manrope:** body, leads (optional Playfair? no — body face), labels, kickers,
   indices, navigation, locale switch, buttons, form-like rows, meta, legal lines,
   phone number in the header.
 - Never set more than 62 ch of running text in Playfair.
-- Never use Playfair below 20 px except the wordmark and the footer phone; the
-  only sanctioned small-serif role is the italic collection tagline at
-  `--fs-h3`/`--fs-h4`.
-- Never letterspace Playfair lowercase; only uppercase wordmark gets
-  `letter-spacing: 0.05em`.
+- Never use Playfair below 20 px except the footer phone; the only sanctioned
+  small-serif role is the italic collection tagline at `--fs-h3`/`--fs-h4`.
+- Never letterspace Playfair lowercase; the italic collection tagline is the
+  only place where italic Playfair is set small.
 
 ### 3.3 Two-tone and italic accents
 
@@ -118,8 +116,9 @@ for the brand:
   the 2nd/3rd grid column).
 - Italic words inside a sentence are allowed for brand tone ("тёплый _бамбук_"),
   maximum one per paragraph.
-- In the wordmark, the last word of `common.brand` is always italic
-  ("День _Ночь_", "Day _Night_").
+- The wordmark is not set in Playfair: the brand lockup follows the shop sign
+  (Manrope 500, uppercase, ДЕНЬ upright and НОЧЬ in the night colour, with the
+  sun and crescent arcs — see visual-language.md §8.2). Never italicise it.
 
 ### 3.4 Labels, numbers, legal text
 

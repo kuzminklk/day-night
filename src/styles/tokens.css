@@ -44,6 +44,11 @@
 	--header-bg: rgb(250 249 245 / 88%);
 	--selection-bg: #f2c200;
 	--selection-ink: #0b0b0a;
+	/* Signage-inspired brand lockup: lit sun, royal-blue night word, no glow. */
+	--logo-sun: var(--accent);
+	--logo-moon: #2637c9;
+	--logo-moon-filter: none;
+	--logo-night-shadow: none;
 	--shadow-soft: 0 18px 48px -32px rgb(11 11 10 / 40%);
 	--shadow-lift: 0 40px 90px -52px rgb(11 11 10 / 48%);
 }
@@ -78,6 +83,11 @@
 	--header-bg: rgb(7 7 12 / 88%);
 	--selection-bg: #7b6bff;
 	--selection-ink: #f4f2ff;
+	/* Night signage: the sun dims, the crescent and НОЧЬ glow with the accent. */
+	--logo-sun: #c2a233;
+	--logo-moon: var(--accent);
+	--logo-moon-filter: drop-shadow(0 0 0.45em rgb(123 107 255 / 70%));
+	--logo-night-shadow: 0 0 0.55em rgb(123 107 255 / 60%);
 	--shadow-soft: 0 18px 48px -32px rgb(0 0 0 / 80%);
 	--shadow-lift: 0 40px 90px -52px rgb(0 0 0 / 90%);
 }

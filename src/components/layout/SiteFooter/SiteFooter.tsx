@@ -38,7 +38,7 @@ export default async function SiteFooter() {
 		<footer className={styles.footer}>
 			<div className="container">
 				<Link href="/" className={styles.brand} aria-label={tCommon('brand')}>
-					<Logo variant="compact" />
+					<Logo variant="full" />
 				</Link>
 
 				<div className={styles.top}>

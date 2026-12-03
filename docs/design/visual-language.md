@@ -249,25 +249,37 @@ Page and section authors build with these; class names are stable.
 | `.visually-hidden`                                        | Screen-reader-only text (labels for icon controls).                                                                                                  |
 | `.no-scroll`                                              | Locks page scroll while the mobile menu is open.                                                                                                     |
 | `.skip-link`                                              | Skip-to-content link, always available by keyboard.                                                                                                  |
-| `.logo` / `.logo__*`                                      | Brand lockup; parents size it with `--logo-mark`, `--logo-word-size`, `--logo-gap`, `--logo-secondary-size`.                                         |
+| `.logo` / `.logo__*`                                      | Signage-style brand lockup; parents size it with `--logo-emblem`, `--logo-word-size`, `--logo-gap`, `--logo-lockup-width`, `--logo-secondary-size`.  |
 
 ### 8.2 Logo
 
-- Files: `docs/design/logo.svg` (currentColor lockup), `logo-light.svg`
-  (ink `#0B0B0A`, for light backgrounds), `logo-dark.svg` (`#FAF9F5`, for dark
-  backgrounds), `logo-mark.svg` (mark only: window, slats, sun, crescent).
-- Live implementation: `src/components/ui/Logo.tsx` — the fixed logotype
-  «День Ночь» is set in Playfair, last word italic; the mark is the same geometry
-  as the SVG. Per AGENTS.md brand policy the **wordmark stays Russian on every
-  locale** (it is a logotype, not translated copy); running copy and legal/contact
-  strings use the localised brand from `common.brand`.
-- Header lockup: mark 32 px + wordmark 17 px. Footer: mark up to 56 px +
-  wordmark `clamp(2.25rem, 7.5vw, 6rem)`. Minimum mark size 20 px; below that use
-  the mark without the wordmark.
-- Clear space: at least the height of the sun disc on all sides. Never stretch,
-  outline, add colour (except currentColor/ink), or rotate the lockup.
+- The lockup is rebuilt after the salon's real illuminated shop sign: a rising
+  yellow sun above the words, a blue crescent with rays below, «САЛОН» as a
+  micro-eyebrow and the fixed Russian wordmark ДЕНЬ / НОЧЬ. It replaced the
+  earlier Playfair wordmark.
+- Files: `docs/design/logo.svg` (colour lockup for light backgrounds),
+  `logo-dark.svg` (colour lockup for dark backgrounds), `logo-light.svg`
+  (one-colour ink version for print) and `logo-mark.svg` (the sun-and-crescent
+  eye only).
+- Live implementation: `src/components/ui/Logo.tsx`. `variant="compact"` is the
+  header/404 lockup (eye + one-line ДЕНЬ НОЧЬ), `variant="full"` is the footer
+  lockup (sun, «САЛОН», ДЕНЬ, НОЧЬ, crescent), `variant="mark"` is the eye alone.
+- **Theme-responsive:** the colours are logo tokens — `--logo-sun`,
+  `--logo-moon`, `--logo-moon-filter`, `--logo-night-shadow`. In the day theme
+  the sun is bright and НОЧЬ prints in deep royal blue (`#2637c9`); in the night
+  theme the sun dims to antique gold, while НОЧЬ and the crescent glow in the
+  blue-violet accent. Colour and filter transition over ~480 ms on theme change
+  (motion is reduced to zero under `prefers-reduced-motion`); the lockup never
+  moves or animates by itself.
+- Sizing: header sets `--logo-emblem` (1.7–2.25 rem) and `--logo-word-size`
+  (0.875–1.125 rem); the footer sets `--logo-lockup-width` (`clamp(15rem, 32vw,
+  27rem)`) and `--logo-word-size` (`clamp(2.4rem, 7vw, 5rem)`). Keep the lockup
+  width and let the arcs scale with it.
+- Clear space: at least the height of the sun's rays on all sides. Never stretch,
+  rotate, recolour the arcs outside the logo tokens, or replace the wordmark with
+  a translated one.
 - The wordmark is a brand asset, not a translation: it always renders the
-  Russian «День Ночь» with the italic last-word treatment, including on the
+  Russian «День Ночь» (ДЕНЬ upright, НОЧЬ in the night colour), including on the
   Belarusian and English locales. Localised brand forms («Дзень Ноч» / "Day
   Night") appear in copy, alt text, metadata and legal lines only.
 
