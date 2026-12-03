@@ -282,6 +282,9 @@ Page and section authors build with these; class names are stable.
   Russian «День Ночь» (ДЕНЬ upright, НОЧЬ in the night colour), including on the
   Belarusian and English locales. Localised brand forms («Дзень Ноч» / "Day
   Night") appear in copy, alt text, metadata and legal lines only.
+- Rendered reference (captured from production in both themes):
+  `docs/qa/screenshots/brand-lockup/header-light.png`, `header-dark.png`,
+  `footer-light.png`, `footer-dark.png`.
 
 ### 8.3 Buttons and links
 
