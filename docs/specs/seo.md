@@ -4,6 +4,10 @@
 
 - `generateMetadata` in `src/app/[locale]/layout.tsx` provides the default title,
   description, Open Graph and Twitter cards per locale.
+- Each locale has its own 1200 × 630 social card in `public/og/og-{locale}.jpg`:
+  the localized brand lockup, the service line and the site URL composed with the
+  salon's illuminated-sign photograph. `pageMetadata()` and JSON-LD point at the
+  card of the active locale.
 - Each page provides its own title and description; the layout template appends
   the site name.
 - Canonical URL is `/{locale}` or `/{locale}/{path}` on the production domain.
@@ -19,8 +23,11 @@
 
 - `src/app/sitemap.ts` lists all locale routes.
 - `src/app/robots.ts` allows everything and points at the sitemap.
-- `src/app/manifest.ts` provides the web app manifest.
-- `/icon.svg` and `/apple-icon.png` are the favicons.
+- `src/app/manifest.ts` provides the web app manifest with the SVG icon plus
+  192 px and 512 px PNG icons (`/icons/`).
+- The eye icon is served as `/icon.svg`, `public/icons/icon-192.png`,
+  `public/icons/icon-512.png`; `/favicon.ico` (16/32/48) and `/apple-icon.png`
+  (180) are generated from the same artwork in `src/app/`.
 
 ## Acceptance criteria
 

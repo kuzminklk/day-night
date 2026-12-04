@@ -77,7 +77,7 @@ export async function generateMetadata({
 			alternateLocale: routing.locales.filter((item) => item !== locale).map((item) => ogLocales[item]),
 			images: [
 				{
-					url: site.ogImage,
+					url: site.ogImages[locale],
 					width: site.ogImageWidth,
 					height: site.ogImageHeight,
 					alt: t('ogAlt'),
@@ -88,7 +88,7 @@ export async function generateMetadata({
 			card: 'summary_large_image',
 			title,
 			description,
-			images: [site.ogImage],
+			images: [site.ogImages[locale]],
 		},
 		icons: {
 			icon: [{url: '/icon.svg', type: 'image/svg+xml'}],

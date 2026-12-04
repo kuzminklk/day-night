@@ -38,7 +38,7 @@ export function pageMetadata({
 			description,
 			images: [
 				{
-					url: site.ogImage,
+					url: site.ogImages[locale],
 					width: site.ogImageWidth,
 					height: site.ogImageHeight,
 					alt: title,

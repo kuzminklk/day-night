@@ -24,7 +24,7 @@ export function buildBusinessJsonLd(locale: Locale) {
 					: 'Curtains, curtain rods and blinds salon in Volkovysk.',
 		url: `${site.url}/${locale}`,
 		telephone: salon.phone,
-		image: `${site.url}${site.ogImage}`,
+		image: `${site.url}${site.ogImages[locale]}`,
 		address: {
 			'@type': 'PostalAddress',
 			streetAddress: street,
