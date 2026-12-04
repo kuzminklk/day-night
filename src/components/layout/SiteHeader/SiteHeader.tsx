@@ -40,7 +40,7 @@ export default async function SiteHeader() {
 		<header className={styles.header}>
 			<div className={`container ${styles.inner}`}>
 				<Link href="/" className={styles.brand} aria-label={tCommon('brand')}>
-					<Logo variant="compact" />
+					<Logo variant="compact" brand={tCommon('brand')} eyebrow={tCommon('logoEyebrow')} />
 				</Link>
 
 				<PrimaryNav items={navItems} label={tNav('ariaLabel')} className={styles.nav} />

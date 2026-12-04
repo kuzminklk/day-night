@@ -117,8 +117,10 @@ for the brand:
 - Italic words inside a sentence are allowed for brand tone ("тёплый _бамбук_"),
   maximum one per paragraph.
 - The wordmark is not set in Playfair: the brand lockup follows the shop sign
-  (Manrope 500, uppercase, ДЕНЬ upright and НОЧЬ in the night colour, with the
-  sun and crescent arcs — see visual-language.md §8.2). Never italicise it.
+  (Manrope 500, uppercase, day word in ink and night word in the night colour,
+  with the sun and crescent arcs — see visual-language.md §8.2). Never italicise
+  it. The words are localized: ДЕНЬ / НОЧЬ, ДЗЕНЬ / НОЧ, DAY / NIGHT, with the
+  eyebrow «Салон» / «Салон» / "Salon".
 
 ### 3.4 Labels, numbers, legal text
 

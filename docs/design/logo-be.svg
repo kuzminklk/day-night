@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 462" fill="none">
+	<!-- Rising sun above the day word -->
+	<g stroke="#f2c200" stroke-width="6.1" stroke-linecap="round" transform="translate(0 8) scale(1.8)">
+		<path d="M28 58A130 130 0 0 1 212 58"/>
+		<path d="M35.8 49.5L25.5 37.2"/>
+		<path d="M75.2 26.7L69.7 11.7"/>
+		<path d="M120 18.8L120 2.8"/>
+		<path d="M164.8 26.7L170.3 11.7"/>
+		<path d="M204.2 49.5L214.5 37.2"/>
+	</g>
+	<!-- Eyebrow -->
+	<text x="219" y="160" text-anchor="middle" fill="#5d5a52" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="7.6">САЛОН</text>
+	<!-- Day and night words -->
+	<text x="219" y="234" text-anchor="middle" fill="#0b0b0a" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="72" font-weight="500" letter-spacing="7.4">ДЗЕНЬ</text>
+	<text x="219" y="312" text-anchor="middle" fill="#2637c9" font-family="Manrope, 'Helvetica Neue', Arial, sans-serif" font-size="72" font-weight="500" letter-spacing="7.4">НОЧ</text>
+	<!-- Crescent with rays below -->
+	<g stroke="#2637c9" stroke-width="6.1" stroke-linecap="round" transform="translate(0 330) scale(1.8)">
+		<path d="M28 6A130 130 0 0 0 212 6"/>
+		<path d="M35.8 14.5L25.5 26.8"/>
+		<path d="M75.2 37.3L69.7 52.3"/>
+		<path d="M120 45.2L120 61.2"/>
+		<path d="M164.8 37.3L170.3 52.3"/>
+		<path d="M204.2 14.5L214.5 26.8"/>
+	</g>
+</svg>

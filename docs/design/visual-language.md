@@ -257,7 +257,8 @@ Page and section authors build with these; class names are stable.
   yellow sun above the words, a blue crescent with rays below, «САЛОН» as a
   micro-eyebrow and the fixed Russian wordmark ДЕНЬ / НОЧЬ. It replaced the
   earlier Playfair wordmark.
-- Files: `docs/design/logo.svg` (colour lockup for light backgrounds),
+- Files: `docs/design/logo.svg` (Russian colour lockup for light backgrounds),
+  `logo-be.svg` and `logo-en.svg` (Belarusian and English wordmarks),
   `logo-dark.svg` (colour lockup for dark backgrounds), `logo-light.svg`
   (one-colour ink version for print) and `logo-mark.svg` (the sun-and-crescent
   eye only).
@@ -278,10 +279,14 @@ Page and section authors build with these; class names are stable.
 - Clear space: at least the height of the sun's rays on all sides. Never stretch,
   rotate, recolour the arcs outside the logo tokens, or replace the wordmark with
   a translated one.
-- The wordmark is a brand asset, not a translation: it always renders the
-  Russian «День Ночь» (ДЕНЬ upright, НОЧЬ in the night colour), including on the
-  Belarusian and English locales. Localised brand forms («Дзень Ноч» / "Day
-  Night") appear in copy, alt text, metadata and legal lines only.
+- **The wordmark is localized.** The lockup reads the brand of the active locale:
+  ДЕНЬ / НОЧЬ with the eyebrow «Салон» in Russian, ДЗЕНЬ / НОЧ with «Салон» in
+  Belarusian and DAY / NIGHT with "SALON" in English. The letters are always set
+  upper-case in Manrope, the day word in ink and the night word in the night
+  colour; only the words and the eyebrow change, never the sun, crescent or
+  geometry. The localized strings come from `common.brand` and
+  `common.logoEyebrow`; the fallbacks in the component are the Russian lockup,
+  used only by standalone documents such as the trilingual 404.
 - Rendered reference (captured from production in both themes):
   `docs/qa/screenshots/brand-lockup/header-light.png`, `header-dark.png`,
   `footer-light.png`, `footer-dark.png`.

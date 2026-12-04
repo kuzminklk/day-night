@@ -50,7 +50,7 @@ export default function GlobalNotFound() {
 							}}
 						>
 							<Link href="/ru" aria-label="День Ночь" style={{display: 'inline-flex'}}>
-								<Logo variant="compact" />
+								<Logo variant="compact" brand="День Ночь" eyebrow="Салон" />
 							</Link>
 							<BlindsThemeSwitcher
 								label="Переключить тему: день или ночь"
