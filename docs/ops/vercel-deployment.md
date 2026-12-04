@@ -30,6 +30,7 @@ the Vercel dashboard (Project → Settings → Git).
 | 2026-12-02 | `dpl_4g42jsMHL32m9zw7qWvLKeEJa9Nt` | production READY — footer project credit line: «Digital Belarus» membership, author and source code |
 | 2026-12-02 | `dpl_AeNVF1nSzgs8k8J9irjzHitkyMxu` | production READY — the project name is shown in the site language: «Цифровая Беларусь» / «Цыфровая Беларусь» / "Digital Belarus" |
 | 2026-12-03 | `dpl_32RPeSXPfYRizzdN4Vu3LGe2WrCp` | production READY — signage-inspired theme-responsive brand lockup, regenerated icons, and the client's signage photographs on the home visit band and contacts hero |
+| 2026-12-04 | `dpl_5ahzbBETc62L6ThQr5QuYWAVAaso` | production READY — the lockup is localized: ДЕНЬ / НОЧЬ, ДЗЕНЬ / НОЧ and DAY / NIGHT with their eyebrow labels |
 
 The first attempt (`dpl_EAzun2iGDGRSBdHRjBWRauLrbzGN`) failed on the Vercel
 build step because pnpm 11 reports install scripts it does not run as a failed
