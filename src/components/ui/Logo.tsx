@@ -9,9 +9,11 @@
  * tokens in `src/styles/tokens.css`, so the change happens with the theme
  * transition and respects `prefers-reduced-motion` (no motion, only colour).
  *
- * AGENTS.md brand policy: the wordmark always reads the Russian «День Ночь» on
- * every locale (it is a logotype, not translated copy); running copy and
- * legal/contact strings use the localised brand from `common.brand`.
+ * The wordmark is localized for the active locale (AGENTS.md brand policy):
+ * «День Ночь», «Дзень Ноч» and "Day Night" all set as the upper-case ДЕНЬ /
+ * НОЧЬ words of the sign; the eyebrow label is «Салон» / "Salon". Callers pass
+ * `brand` and `eyebrow` from the `common` message namespace; the fallbacks are
+ * the Russian lockup for standalone documents such as the trilingual 404.
  *
  * Sizing is controlled from the parent via CSS custom properties:
  *   --logo-emblem, --logo-word-size, --logo-gap, --logo-secondary-size.
@@ -21,14 +23,16 @@
 
 type LogoVariant = 'compact' | 'full' | 'mark';
 
-/** The wordmark is always the Russian logotype (AGENTS.md brand policy). */
+/** Fallback wordmark for standalone documents (e.g. the trilingual 404). */
 export const LOGO_WORDMARK = 'День Ночь';
-/** The word above the day word in the full lockup, as on the salon sign. */
+/** Fallback eyebrow label; callers pass the localized `common.logoEyebrow`. */
 export const LOGO_EYEBROW = 'Салон';
 
 export type LogoProps = {
-	/** Wordmark override. Defaults to the fixed Russian logotype. */
+	/** Wordmark for the active locale, e.g. «День Ночь», «Дзень Ноч», "Day Night". */
 	brand?: string;
+	/** Eyebrow label above the day word in the full lockup, e.g. «Салон» / "Salon". */
+	eyebrow?: string;
 	/** Optional secondary line under the lockup, e.g. a descriptor. */
 	secondary?: string;
 	variant?: LogoVariant;
@@ -37,6 +41,7 @@ export type LogoProps = {
 
 export default function Logo({
 	brand = LOGO_WORDMARK,
+	eyebrow = LOGO_EYEBROW,
 	secondary,
 	variant = 'compact',
 	className,
@@ -63,7 +68,7 @@ export default function Logo({
 				<>
 					<SunArc className="logo__arc logo__arc--sun" />
 					<span className="logo__stacked">
-						<span className="logo__eyebrow">{LOGO_EYEBROW}</span>
+						<span className="logo__eyebrow">{eyebrow}</span>
 						<span className="logo__words">
 							<span className="logo__word logo__word--day">{day}</span>
 							{night ? <span className="logo__word logo__word--night">{night}</span> : null}

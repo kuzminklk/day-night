@@ -59,9 +59,10 @@ the source: `messages/ru/` for UI strings and the Russian seeds in
 `src/content/` for domain data. Every Russian key must have `be` and `en`
 counterparts; never ship a partially translated locale. The brand is localised in running copy:
 «День Ночь» in Russian, «Дзень Ноч» in Belarusian (the form used in the salon's
-own Belarusian posts) and "Day Night" in English. The signage-style brand lockup stays the
-Russian «День Ночь» (ДЕНЬ / НОЧЬ with the sun and crescent) on every locale;
-legal and contact strings use the localised form.
+own Belarusian posts) and "Day Night" in English. The signage-style brand lockup is
+localized for the active locale (ДЕНЬ / НОЧЬ, ДЗЕНЬ / НОЧ, DAY / NIGHT, with the
+eyebrow «Салон» / «Салон» / "Salon" from `common.brand` and `common.logoEyebrow`);
+the trilingual 404 keeps the Russian lockup as its fallback.
 Belarusian is a first-class locale: posts and articles about the salon are
 occasionally published in Belarusian, so the tone must be natural, not a
 calque of Russian.
