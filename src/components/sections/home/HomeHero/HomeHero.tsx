@@ -2,6 +2,7 @@ import Image from 'next/image';
 import {getTranslations} from 'next-intl/server';
 import {Link} from '@/i18n/navigation';
 import {images} from '@/content/images';
+import Logo from '@/components/ui/Logo';
 import {salon} from '@/content/salon';
 import type {Locale} from '@/i18n/routing';
 import styles from './HomeHero.module.css';
@@ -11,10 +12,11 @@ type HomeHeroProps = {
 };
 
 /**
- * Full-height editorial hero: oversized day/night display type next to the
- * salon's atmosphere photograph. The photograph follows the theme — the day
- * photo in the light theme, the night photo in the dark one — so the hero
- * itself demonstrates the salon's day/night idea.
+ * Full-height editorial hero: the illuminated signage lockup — the eye of the
+ * salon's real shop sign — as the main brand statement next to the atmosphere
+ * photograph. The lockup and the photograph both follow the theme (day photo
+ * and day-colour lockup in the light theme, night photo and glowing lockup in
+ * the dark one), so the hero itself demonstrates the salon's day/night idea.
  */
 export default async function HomeHero({locale}: HomeHeroProps) {
 	const t = await getTranslations({locale, namespace: 'home.hero'});
@@ -26,11 +28,13 @@ export default async function HomeHero({locale}: HomeHeroProps) {
 			<div className={styles.content}>
 				<p className="kicker">{t('kicker')}</p>
 
-				<h1 className={`display-xl ${styles.title}`} id="home-hero-title">
-					<span className={styles.titleLine}>{t('titleLine1')}</span>{' '}
-					<span className={`${styles.titleLine} ${styles.titleLineItalic}`}>
-						{t('titleLine2')}
-					</span>
+				<h1 className={styles.title} id="home-hero-title" aria-label={tCommon('brand')}>
+					<Logo
+						className={styles.lockup}
+						variant="full"
+						brand={tCommon('brand')}
+						eyebrow={tCommon('logoEyebrow')}
+					/>
 				</h1>
 
 				<div className={styles.bottom}>

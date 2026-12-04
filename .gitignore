@@ -27,6 +27,9 @@ pnpm-debug.log*
 # vercel
 .vercel
 
+# generated caches (OG fonts)
+/.cache
+
 # tests and local artifacts
 /coverage
 /test-results

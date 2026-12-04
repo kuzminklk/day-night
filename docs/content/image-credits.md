@@ -65,9 +65,9 @@ they replaced the earlier Instagram derivatives with the same file names:
 
 ## Social cards
 
-The social cards `/og/og-ru.jpg`, `/og/og-be.jpg` and `/og/og-en.jpg` are not
-photographs: they are generated 1200 × 630 brand cards — the localized
-signage lockup, the service line and the site URL on the brand night background,
-with the client-supplied photograph of the illuminated sign
-(`/images/home/showroom.jpg`) composed on the right. Regenerate them from the
-lockup geometry and the same photograph when the brand or the copy changes.
+The social cards `/og/og-ru.jpg`, `/og/og-be.jpg` and `/og/og-en.jpg` contain no
+photography. They are generated 1200 × 630 typographic miniatures of the site:
+a day panel with the signage lockup, the salon tagline and the contacts, and a
+night panel with the same lockup glowing behind the blinds hairlines. Regenerate
+them with `python3 scripts/generate-og.py` after brand or copy changes; the
+generator caches its fonts in `.cache/og-fonts`.
