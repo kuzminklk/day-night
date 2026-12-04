@@ -287,9 +287,10 @@ Page and section authors build with these; class names are stable.
   geometry. The localized strings come from `common.brand` and
   `common.logoEyebrow`; the fallbacks in the component are the Russian lockup,
   used only by standalone documents such as the trilingual 404.
-- Rendered reference (captured from production in both themes):
-  `docs/qa/screenshots/brand-lockup/header-light.png`, `header-dark.png`,
-  `footer-light.png`, `footer-dark.png`.
+- Rendered reference (captured from production in all three locales and both
+  themes): `docs/qa/screenshots/brand-lockup/header-{ru,be,en}-light.png` and
+  `footer-{ru,be,en}-light.png`, plus `footer-ru-dark.png` and
+  `footer-en-dark.png`.
 
 ### 8.3 Buttons and links
 
