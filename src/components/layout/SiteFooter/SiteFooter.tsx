@@ -3,7 +3,6 @@ import {Link} from '@/i18n/navigation';
 import {type Locale} from '@/i18n/routing';
 import {salon} from '@/content/salon';
 import {site} from '@/lib/site';
-import Logo from '@/components/ui/Logo';
 import {Instagram, Phone} from '@/components/ui/Icons';
 import styles from './SiteFooter.module.css';
 
@@ -26,6 +25,7 @@ export default async function SiteFooter() {
 	]);
 
 	const currentLocale = locale as Locale;
+	const [brandDay, brandNight] = tCommon('brand').split(/\s+/);
 	const navItems = [
 		{href: '/', label: tNav('home')},
 		{href: '/collections', label: tNav('collections')},
@@ -38,7 +38,15 @@ export default async function SiteFooter() {
 		<footer className={styles.footer}>
 			<div className="container">
 				<Link href="/" className={styles.brand} aria-label={tCommon('brand')}>
-					<Logo variant="full" brand={tCommon('brand')} eyebrow={tCommon('logoEyebrow')} />
+					<span className={styles.wordmark}>
+						{brandDay}
+						{brandNight ? (
+							<>
+								{' '}
+								<em>{brandNight}</em>
+							</>
+						) : null}
+					</span>
 				</Link>
 
 				<div className={styles.top}>

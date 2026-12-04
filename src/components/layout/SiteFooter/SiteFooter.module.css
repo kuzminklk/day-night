@@ -16,13 +16,28 @@
 	margin-block-end: var(--space-8);
 	color: var(--ink);
 	border-radius: var(--radius-sm);
-	--logo-lockup-width: clamp(15rem, 32vw, 27rem);
-	--logo-word-size: clamp(2.4rem, 7vw, 5rem);
 }
 
-.brand:hover :global(.logo),
-.brand:focus-visible :global(.logo) {
-	opacity: 0.85;
+/* The footer wordmark is typographic: the illuminated lockup is the hero's. */
+.wordmark {
+	font-family: var(--font-display);
+	font-size: clamp(2.25rem, 7.5vw, 6rem);
+	font-weight: var(--fw-semibold);
+	line-height: 1;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: var(--ink);
+	transition: opacity var(--dur-fast) var(--ease-out);
+}
+
+.wordmark em {
+	font-style: italic;
+	font-weight: var(--fw-medium);
+}
+
+.brand:hover .wordmark,
+.brand:focus-visible .wordmark {
+	opacity: 0.8;
 }
 
 .top {

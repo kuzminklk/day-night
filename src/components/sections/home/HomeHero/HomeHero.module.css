@@ -25,15 +25,10 @@
 	animation: hero-rise var(--dur-reveal) var(--ease-out) 120ms both;
 }
 
-.titleLine {
-	display: block;
-}
-
-/* The one two-tone display heading of the page: ink day, muted italic night. */
-.titleLineItalic {
-	padding-inline-start: clamp(1.5rem, 6vw, 5rem);
-	font-style: italic;
-	color: var(--ink-muted);
+/* The signage lockup is the hero's main brand statement. */
+.lockup {
+	--logo-lockup-width: clamp(16rem, 28vw, 26rem);
+	--logo-word-size: clamp(2.4rem, 4.6vw, 4.4rem);
 }
 
 .bottom {
@@ -186,6 +181,11 @@
 	.content {
 		gap: var(--space-5);
 		padding-inline: var(--gutter);
+	}
+
+	.lockup {
+		--logo-lockup-width: min(100%, 22rem);
+		--logo-word-size: clamp(2.1rem, 9.6vw, 3.2rem);
 	}
 
 	.media {

@@ -21,7 +21,8 @@ document with one home link per locale (ADR 0008).
 
 ## Page composition
 
-- **Home.** Hero (full-bleed photography, oversized display title, two CTAs) →
+- **Home.** Hero (the illuminated signage lockup as the main brand statement,
+  full-bleed photography, two CTAs) →
   product marquee → manifesto with verified salon facts → four collection cards →
   day/night concept interlude → process (4 steps) → gallery preview → Instagram
   feed → showroom/contact band.
@@ -42,7 +43,8 @@ document with one home link per locale (ADR 0008).
   theme switcher, phone CTA. A mobile menu replaces the centre navigation below
   the tablet breakpoint. The header never duplicates the theme switcher in page
   content.
-- Footer: wordmark, short salon description, navigation, collection links,
+- Footer: oversized typographic wordmark, short salon description, navigation,
+  collection links,
   contacts, legal line (UNP 590112702), a languages block, the small copyright
   print, and the project small print: the site is created as part of the
   «Digital Belarus» project (shown in the locale's own name — «Цифровая
