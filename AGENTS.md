@@ -140,7 +140,10 @@ bogus locale.
 **i18n and SEO.** Every visible change needs all three locales. Dates and prices
 are formatted per locale (`src/lib/format.ts`); prices use the `BYN` currency
 code. Metadata lives in `src/app/[locale]/layout.tsx` (per-locale title,
-description, canonical, `hreflang` alternates, Open Graph, Twitter). JSON-LD
+description, canonical, `hreflang` alternates, Open Graph, Twitter). Social cards
+are per-locale images in `public/og/og-{locale}.jpg` rendered from the brand
+lockup and the salon's sign photograph; the eye icon family (favicon, app icons,
+manifest icons) is generated from `src/app/icon.svg`. JSON-LD
 `HomeGoodsStore`/`LocalBusiness` is generated in `src/lib/jsonld.ts`. Sitemap,
 robots and manifest live in `src/app/`.
 

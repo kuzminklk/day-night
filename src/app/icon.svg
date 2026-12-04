@@ -1,6 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+	<defs>
+		<radialGradient id="sky" cx="50%" cy="78%" r="70%">
+			<stop offset="0%" stop-color="#7b6bff" stop-opacity="0.35" />
+			<stop offset="55%" stop-color="#7b6bff" stop-opacity="0.08" />
+			<stop offset="100%" stop-color="#7b6bff" stop-opacity="0" />
+		</radialGradient>
+		<radialGradient id="sunGlow" cx="50%" cy="26%" r="42%">
+			<stop offset="0%" stop-color="#f2c200" stop-opacity="0.22" />
+			<stop offset="100%" stop-color="#f2c200" stop-opacity="0" />
+		</radialGradient>
+	</defs>
 	<rect width="64" height="64" rx="14" fill="#0b0b0a" />
-	<g transform="translate(8 13) scale(0.4)" fill="none" stroke-linecap="round">
+	<rect width="64" height="64" rx="14" fill="url(#sunGlow)" />
+	<rect width="64" height="64" rx="14" fill="url(#sky)" />
+	<g transform="translate(2 8) scale(0.5)" fill="none" stroke-linecap="round">
 		<g stroke="#f2c200" stroke-width="5">
 			<path d="M24 44A52 52 0 0 1 96 44" />
 			<path d="M22.5 44 13.3 34.9" />

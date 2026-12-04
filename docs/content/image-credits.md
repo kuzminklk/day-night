@@ -52,7 +52,6 @@ registry entry in `src/content/images.ts` and the row below, then rebuild.
 | `/images/instagram/post-rods.jpg` | https://www.instagram.com/p/DZKit6yIorJ/ |
 | `/images/gallery/roller-day-night.jpg` | https://www.instagram.com/p/DMu4VgTI_bK/ |
 | `/images/gallery/roller-cassette.jpg` | https://www.instagram.com/p/DKbe_s9Id40/ |
-| `/og/og.jpg` | https://www.instagram.com/p/Db5UzdnCGMY/ |
 
 ## Client-provided photographs
 
@@ -64,5 +63,11 @@ they replaced the earlier Instagram derivatives with the same file names:
 | `/images/home/showroom.jpg` | The yellow sun and blue «День Ночь» sign above the salon entrance |
 | `/images/home/contacts-interior.jpg` | The interior wall sign listing ролло-шторы, карнизы and постельное бельё |
 
-The Open Graph image `/og/og.jpg` is a 1200 × 630 crop of the living-room photograph`
-from the post above, generated from the same derivative pipeline.
+## Social cards
+
+The social cards `/og/og-ru.jpg`, `/og/og-be.jpg` and `/og/og-en.jpg` are not
+photographs: they are generated 1200 × 630 brand cards — the localized
+signage lockup, the service line and the site URL on the brand night background,
+with the client-supplied photograph of the illuminated sign
+(`/images/home/showroom.jpg`) composed on the right. Regenerate them from the
+lockup geometry and the same photograph when the brand or the copy changes.

@@ -2,7 +2,12 @@
 export const site = {
 	url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://day-night-nu.vercel.app',
 	name: 'Day Night',
-	ogImage: '/og/og.jpg',
+	/** Localized social cards generated from the brand lockup and the sign photograph. */
+	ogImages: {
+		ru: '/og/og-ru.jpg',
+		be: '/og/og-be.jpg',
+		en: '/og/og-en.jpg',
+	},
 	ogImageWidth: 1200,
 	ogImageHeight: 630,
 	instagram: 'https://www.instagram.com/day_night_volkovysk/',

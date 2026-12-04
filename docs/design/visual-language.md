@@ -291,6 +291,12 @@ Page and section authors build with these; class names are stable.
   themes): `docs/qa/screenshots/brand-lockup/header-{ru,be,en}-light.png` and
   `footer-{ru,be,en}-light.png`, plus `footer-ru-dark.png` and
   `footer-en-dark.png`.
+- Brand artwork family: the eye icon (`src/app/icon.svg`) is the compact
+  sun-and-crescent eye on the brand night tile; `/favicon.ico` (16/32/48),
+  `/apple-icon.png` (180) and the manifest icons (`/icons/icon-192.png`,
+  `/icons/icon-512.png`) are generated from it. The localized social cards
+  `public/og/og-{ru,be,en}.jpg` (1200 × 630) compose the lockup, the service line
+  and the site URL with the client's photograph of the illuminated sign.
 
 ### 8.3 Buttons and links
 

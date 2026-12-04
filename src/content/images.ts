@@ -55,7 +55,6 @@ export const images = {
 		questions: {src: '/images/instagram/post-questions.jpg', width: 1080, height: 1350},
 		rods: {src: '/images/instagram/post-rods.jpg', width: 1080, height: 1350},
 	},
-	og: {src: '/og/og.jpg', width: 1200, height: 630},
 } as const satisfies Record<string, Record<string, ImageAsset> | ImageAsset>;
 
 export type Images = typeof images;
