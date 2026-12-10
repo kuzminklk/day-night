@@ -157,7 +157,9 @@ without a privacy review and an ADR.
 salon and may not be reused. Keep the MIT copyright line when copying code.
 
 **Git.** Small, descriptive English commits, one feature per commit, with the
-trailers `Agent: DeepSeek Harness` and `Model: DeepSeek V4.1 Flash Max`.
+trailers `Agent: DeepSeek Harness` and `Model: DeepSeek V4.1 Flash (Max)`.
+Put effort/tier qualifiers in parentheses; `Orchestrator` is Antigravity-only and
+is never added to DeepSeek Harness trailers.
 Do not commit `.next*`, `node_modules`, `.pnpm-store`, `.env*`, local screenshots
 or generated test output. Agent/model attribution belongs to the commit metadata,
 README and documentation only — never put it into the website content, message

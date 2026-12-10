@@ -45,7 +45,7 @@ Version Control: Git, GitHub
 ### Agent and model
 
 - Agent: DeepSeek Harness
-- Model: DeepSeek V4.1 Flash Max
+- Model: DeepSeek V4.1 Flash (Max)
 
 The website was produced with this agent/model pair. Every commit in this
 repository records the same information as `Agent:` and `Model:` git trailers;
