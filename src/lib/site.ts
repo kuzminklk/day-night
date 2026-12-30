@@ -14,5 +14,5 @@ export const site = {
 	/** Project credit links shown in the footer small print. */
 	sourceCode: 'https://github.com/kuzminklk/day-night',
 	authorUrl: 'https://kuzminklk.vercel.app/',
-	digitalBelarus: 'https://digital-belarus.vercel.app/',
+	digitalBelarus: 'https://digital-belarus.by/',
 } as const;
